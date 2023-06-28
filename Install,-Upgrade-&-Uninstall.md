@@ -19,7 +19,7 @@ The **install.sh** installs third-party dependencies with system package manager
 - [Git](https://git-scm.com/).
 - [Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim).
 - Programming languages:
-  - C/C++ toolchain([clang](https://clang.llvm.org/)/[gcc](https://gcc.gnu.org/), [make](https://www.gnu.org/software/make/), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/), [autoconf](https://www.gnu.org/software/autoconf/), [automake](https://www.gnu.org/software/automake/) and [cmake](https://cmake.org/)).
+  - C/C++ toolchain:[clang](https://clang.llvm.org/)/[gcc](https://gcc.gnu.org/), [make](https://www.gnu.org/software/make/), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/), [autoconf](https://www.gnu.org/software/autoconf/), [automake](https://www.gnu.org/software/automake/) and [cmake](https://cmake.org/).
   - [Rust](https://www.rust-lang.org/) and modern commands: [rg](https://github.com/BurntSushi/ripgrep), [fd](https://github.com/sharkdp/fd), [bat](https://github.com/sharkdp/bat).
   - [Python3](https://www.python.org/)(python2 is not supported) and [pynvim](https://pypi.org/project/pynvim/) package.
   - [Node.js](https://nodejs.org/) and [neovim](https://www.npmjs.com/package/neovim) package.
