@@ -101,18 +101,16 @@ cd $env:USERPROFILE\.nvim
 
 # Upgrade
 
-There's actually no upgrade in this config, please pull origin main and re-install.
+1. Pull latest origin main and re-install.
 
-1. Pull latest origin main.
-
-   - For MacOS/Linux:
+   - For MacOS/Linux
 
      ```bash
      rm -rf ~/.nvim/lazy && rm -rf ~/.nvim/mason
      cd ~/.nvim && git pull origin main && ./install.sh
      ```
 
-   - For Windows:
+   - For Windows
 
      ```powetshell
      rm $env:USERPROFILE\.nvim\lazy
