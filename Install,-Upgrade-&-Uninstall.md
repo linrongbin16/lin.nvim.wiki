@@ -75,4 +75,22 @@ After this step, **git.exe** and Linux built-in commands(such as **bash.exe**, *
 
 > Use a package manager([chocolatey](https://chocolatey.org/), [scoop](https://scoop.sh/)) can be a better choice, just make sure they're available in **$env:PATH**.
 
+## Patched GUI Fonts
+
+- [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases).
+
+## Run PowerShell Command
+
+```powershell
+git clone https://github.com/linrongbin16/lin.nvim $env:USERPROFILE\.nvim
+cd $env:USERPROFILE\.nvim
+.\install.ps1
+```
+
+## Notice
+
+- If you are using WSL, **C:\Windows\System32\bash.exe** could lead you to WSL instead of the **bash.exe** from [Git for Windows](https://git-scm.com/). Make sure the git path is ahead of **C:\Windows\System32**, so git bash will be first detected (**wsl.exe** could connect to WSL as well so no need to worry about losing **C:\Windows\System32\bash.exe**).
+
+- Disable Windows App alias **python.exe** and **python3.exe**, it could lead you to the Windows Store.
+
 # Upgrade & Uninstall
