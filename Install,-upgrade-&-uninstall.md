@@ -6,7 +6,7 @@ git clone https://github.com/linrongbin16/lin.nvim ~/.nvim && cd ~/.nvim && ./in
 
 And that's all of it.
 
-## Support Platforms
+## Support platforms
 
 The **install.sh** installs third-party dependencies with system package manager if not exist. The supported platforms are:
 
@@ -16,7 +16,7 @@ The **install.sh** installs third-party dependencies with system package manager
 - MacOS: use `brew` as package installer, please install [Xcode](https://developer.apple.com/xcode/) and [homebrew](https://brew.sh/) as pre-requirements.
 - Other *NIX systems such as gentoo, bsd are not supported yet.
 
-## Third-party Dependencies
+## Third-party dependencies
 
 - [Git](https://git-scm.com/).
 - [Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim).
@@ -34,11 +34,11 @@ The **install.sh** installs third-party dependencies with system package manager
 
 > Please choose x86_64 for all below dependencies.
 
-## Developer Mode
+## Developer mode
 
 Enable [developer mode](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development#activate-developer-mode) for Windows.
 
-## Visual Studio
+## Visual studio
 
 Install [Visual Studio](https://www.visualstudio.com/) with the below 2 components:
 
@@ -65,7 +65,7 @@ Install [Git for Windows Setup](https://git-scm.com/downloads) with the below 3 
 
 After this step, `git.exe` and Linux built-in commands(such as `bash.exe`, `cp.exe`, `mv.exe`, `ls.exe`) will be available in `$env:PATH`.
 
-## Third-party Dependencies
+## Third-party dependencies
 
 - [Neovim](https://github.com/neovim/neovim/releases/latest): add `nvim.exe` to `$env:PATH`.
 - [CMake](https://github.com/Kitware/CMake/releases/latest): add `cmake.exe` to `$env:PATH`.
@@ -77,11 +77,11 @@ After this step, `git.exe` and Linux built-in commands(such as `bash.exe`, `cp.e
 
 > Use a package manager([chocolatey](https://chocolatey.org/), [scoop](https://scoop.sh/)) can be a better choice, just make sure they're available in `$env:PATH`.
 
-## Patched GUI Fonts
+## Patched GUI fonts
 
 - [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases).
 
-## Run PowerShell Command
+## Run PowerShell command
 
 ```powershell
 git clone https://github.com/linrongbin16/lin.nvim $env:USERPROFILE\.nvim
