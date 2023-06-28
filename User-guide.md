@@ -14,9 +14,9 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 - _M_
 
-# Global Keymaps
+# Global keymaps
 
-## Ctrl/Cmd+? Keys
+## Ctrl/Cmd+? keys
 
 Ctrl/cmd+? follows the classic editors' behavior under Windows:
 
@@ -31,7 +31,7 @@ Ctrl/cmd+? follows the classic editors' behavior under Windows:
 
 For macOS, ctrl+? works at the same time.
 
-## Plugin Keys
+## Plugin keys
 
 - `<Leader>tr` 🄽 - Toggle file explorer by `:Neotree<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
@@ -44,9 +44,9 @@ For macOS, ctrl+? works at the same time.
 - `<Leader>wk` 🄽 - Open key binding cheat sheet by `:WhichKey` (normal mode), `:WhichKey '' v` (visual mode), `:WhichKey '' i` (insert mode).
 - `<Leader>gd` 🄽 - Generate document(annotation) by `:DogeGenerate<CR>`.
 
-## Vim Keys
+## Vim keys
 
-1. Save File
+1. Save file
 
    - `<Leader>ww` 🄽 - Save file without formatting, e.g. `:noa w<CR>`.
 
@@ -61,7 +61,7 @@ For macOS, ctrl+? works at the same time.
 
    - `<Leader>zz` 🄽 - Toggle folding.
 
-4. Copy/paste Across Difference Instances
+4. Copy/paste across difference instances
 
    > Copy/paste across different Neovim instances through a remote ssh could be difficult, here introduce two shortcuts using local cache:
 
@@ -70,7 +70,7 @@ For macOS, ctrl+? works at the same time.
 
 # UI
 
-## File Explorer
+## File explorer
 
 Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
 Here're some most useful keys:
@@ -106,7 +106,7 @@ Here're some most useful keys:
 
 For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
 
-## Tabline/Buffers
+## Tabline/buffers
 
 Supported by [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) and [vim-bbye](https://github.com/moll/vim-bbye).
 Here're some most useful keys:
@@ -117,7 +117,7 @@ Here're some most useful keys:
    - `]b`/`[b` 🄽 - Go to next(👉)/previous(👈) buffer.
    - `<Leader>bd`/`<Leader>bD` 🄽 - Close current buffer by `:Bdelete`, or forcibly by `:Bdelete!`.
 
-2. Move/Re-order
+2. Move/re-order
 
    - `<Leader>.`/`<Leader>,` 🄽 - Move/re-order current buffer to next(👉)/previous(👈) position.
 
@@ -126,7 +126,7 @@ Here're some most useful keys:
    - `<LeftMouse>` 🄽 - Go to target buffer.
    - `<RightMouse>` 🄽 - Close target buffer.
 
-## Highlight Words
+## Highlight words
 
 Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim#highlight-words)).
 
@@ -135,13 +135,13 @@ Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out 
 - `<Leader>hn` 🄽 - Navigate to next(👇) highlight word.
 - `<Leader>hN` 🄽 - Navigate to previous(👆) highlight word.
 
-## GUI Font
+## GUI font
 
 Patched-font [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases) is used by default. Please configure GUI font in [cfg/other.vim](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/cfg/other.vim#L2).
 
-# IDE Features
+# IDE features
 
-## Auto-Complete
+## Auto-complete
 
 Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 
@@ -152,7 +152,7 @@ Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 - `<ESC>`/`<C-[>` 🄸 - Close suggestion.
 - `<C-f>`/`<C-b>` 🄸 - Navigate to next(👉)/previous(👈) snippet placeholder.
 
-## Symbol Navigation
+## Symbol navigation
 
 Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim#symbol-navigation)).
 
@@ -175,19 +175,19 @@ Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check o
 
 For full key mappings list, please refer to glance's [default-mappings](https://github.com/DNLHC/glance.nvim).
 
-## Symbol Helpers
+## Symbol helpers
 
 - `K` 🄽 - Show hover information.
 - `<C-k>` 🄽 - Show signature help.
 - `<Leader>rn` 🄽 - Rename symbol.
 
-## Code Format
+## Code format
 
 Code format runs on file save asynchronous by default. To forcibly trigger code format:
 
 - `<Leader>cf` 🄽 🅇 - Synchronously format code in current buffer (normal mode) or on visual selections (visual mode).
 
-## Code Action
+## Code action
 
 - `<Leader>ca` 🄽 🅇 - Run code actions under cursor (normal mode) or on visual selections (visual mode).
 
@@ -200,13 +200,13 @@ Code format runs on file save asynchronous by default. To forcibly trigger code 
 
 > Configure these key mappings in [lua/cfg/lsp/basic.lua](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/lua/cfg/lsp/basic.lua#L1).
 
-# LSP Management
+# LSP management
 
 Unlike [coc.nvim](https://github.com/neoclide/coc.nvim), there's no such all-in-one framework in Neovim's world.
 
 But with the help of [mason.nvim](https://github.com/williamboman/mason.nvim), [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
 
-## Lsp Plugins Introduction
+## Introduction
 
 To bring lsp based auto-complete to user, quite a few plugins are assembled:
 
