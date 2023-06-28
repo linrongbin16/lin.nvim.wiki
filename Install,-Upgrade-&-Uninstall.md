@@ -4,6 +4,8 @@
 git clone https://github.com/linrongbin16/lin.nvim ~/.nvim && cd ~/.nvim && ./install.sh
 ```
 
+And that's all of it!
+
 ## Support Platforms
 
 The **install.sh** installs third-party dependencies with system package manager if not exist. The supported platforms are:
