@@ -138,3 +138,86 @@ Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out 
 ## GUI Font
 
 Patched-font [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases) is used by default. Please configure GUI font in [cfg/other.vim](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/cfg/other.vim#L2).
+
+# IDE Features
+
+## Auto-Complete
+
+Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
+
+- `<C-n>`/`<Down>` 🄸 - Navigate to next(👇) suggestion.
+- `<C-p>`/`<Up>` 🄸 - Navigate to previous(👆) suggestion.
+- `<C-u>`/`<C-d>` 🄸 - Scroll up(👆)/down(👇) the suggestion docs.
+- `<TAB>`/`<CR>` 🄸 - Confirm current suggestion.
+- `<ESC>`/`<C-[>` 🄸 - Close suggestion.
+- `<C-f>`/`<C-b>` 🄸 - Navigate to next(👉)/previous(👈) snippet placeholder.
+
+## Symbol Navigation
+
+Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim#symbol-navigation)).
+
+### For list window (on the right)
+
+- `j`/`k` (default) and `<Down>`/`<Up>` (default) 🄽 - Navigate to next(👇)/previous(👆) item.
+- `<Tab>`/`<S-Tab>` (default) 🄽 - Navigate to next(👇)/previous(👆) group(by file).
+- `o`/`<Enter>` (default) 🄽 - Open item.
+- `s` (old) => `<C-w>s` (new) 🄽 - Open item in split.
+- `v` (old) => `<C-w>v` (new) 🄽 - Open item in vsplit.
+- `t` (old) => `<C-w>t` (new) 🄽 - Open item in new tab.
+- `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go to preview window.
+- `q`/`Q`/`<Esc>` (default) 🄽 - Quit.
+
+### For preview window (on the left)
+
+- `<Tab>`/`<S-Tab>` (old) are removed. You need to go back to list window before jump to next/previous group.
+- `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go back to list window.
+- `Q` (default) 🄽 - Quit.
+
+For full key mappings list, please refer to glance's [default-mappings](https://github.com/DNLHC/glance.nvim).
+
+## Symbol Helpers
+
+- `K` 🄽 - Show hover information.
+- `<C-k>` 🄽 - Show signature help.
+- `<Leader>rn` 🄽 - Rename symbol.
+
+## Code Format
+
+Code format runs on file save asynchronous by default. To forcibly trigger code format:
+
+- `<Leader>cf` 🄽 🅇 - Synchronously format code in current buffer (normal mode) or on visual selections (visual mode).
+
+## Code Action
+
+- `<Leader>ca` 🄽 🅇 - Run code actions under cursor (normal mode) or on visual selections (visual mode).
+
+## Diagnostics
+
+- `[d`/`]d` 🄽 - Go to previous(👆)/next(👇) diagnostic location.
+- `[e`/`]e` 🄽 - Go to previous(👆)/next(👇) error location.
+- `[w`/`]w` 🄽 - Go to previous(👆)/next(👇) warning location.
+- `<Leader>ds` 🄽 - Show diagnostic under cursor.
+
+> Configure these key mappings in [lua/cfg/lsp/basic.lua](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/lua/cfg/lsp/basic.lua#L1).
+
+# LSP Management
+
+Unlike [coc.nvim](https://github.com/neoclide/coc.nvim), there's no such all-in-one framework in Neovim's world.
+
+But with the help of [mason.nvim](https://github.com/williamboman/mason.nvim), [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
+
+## Lsp Plugins Introduction
+
+To bring lsp based auto-complete to user, quite a few plugins are assembled:
+
+- [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): Lsp servers configurations. Neovim's builtin lsp still needs lots of configurations to be out-of-box, this is a pre-requirement for all other lsp plugins.
+- [nvim-cmp](https://github.com/hrsh7th/nvim-cmp): Auto-complete engine. It collects completion sources from other extensions, and provides suggestions when user typing: [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp), [cmp-buffer](https://github.com/hrsh7th/cmp-buffer), [cmp-async-path](https://github.com/FelipeLema/cmp-async-path). [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline), [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip).
+- [mason.nvim](https://github.com/williamboman/mason.nvim): Lsp server management(add/remove/update). Usually you need to manually maintain compiler/interpreter for a specific language, and setup them via nvim-lspconfig. With this plugin, you can use `:Mason` to do all these things.
+- [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim): Working with mason, to ensure specific lsp servers installed and automatically setup them, to avoid duplicated `lspconfig[server].setup({...})`.
+- [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim): Provide extra formatter/linter/codeActions/diagnostics by injecting lsp server, with its sources.
+
+  > Sometimes a lsp server is not enough, for example `pyright` doesn't provide formatters, while `black` and `isort` cannot be registered as a lsp server. In this case, we need to register them as null-ls sources, thus format code through language protocols. So does `pylint`, `eslint`, `prettier`, `grammarly`, etc.
+
+- [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim): Working with null-ls and mason, to ensure null-ls sources installed via mason, and automatically setup null-ls sources.
+
+There're more UI improvement plugins leave to you to find out.
