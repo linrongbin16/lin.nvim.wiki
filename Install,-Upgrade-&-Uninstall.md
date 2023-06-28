@@ -108,18 +108,18 @@ There's actually no upgrade in this config, please pull origin main and re-insta
    - For MacOS/Linux:
 
      ```bash
-rm -rf ~/.nvim/lazy && rm -rf ~/.nvim/mason
-cd ~/.nvim && git pull origin main && ./install.sh
+     rm -rf ~/.nvim/lazy && rm -rf ~/.nvim/mason
+     cd ~/.nvim && git pull origin main && ./install.sh
      ```
 
    - For Windows:
 
      ```powetshell
-rm $env:USERPROFILE\.nvim\lazy
-rm $env:USERPROFILE\.nvim\mason
-cd $env:USERPROFILE\.nvim
-git pull origin main
-.\install.ps1
+     rm $env:USERPROFILE\.nvim\lazy
+     rm $env:USERPROFILE\.nvim\mason
+     cd $env:USERPROFILE\.nvim
+     git pull origin main
+     .\install.ps1
      ```
 
 # Uninstall
