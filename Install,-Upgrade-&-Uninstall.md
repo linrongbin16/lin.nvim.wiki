@@ -61,4 +61,18 @@ Install [Git for Windows Setup](https://git-scm.com/downloads) with the below 3 
   
   ![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/612abfc3-a3b7-40a0-8db0-7364264d7ad3)
 
+After this step, **git.exe** and Linux built-in commands(such as **bash.exe**, **cp.exe**, **mv.exe**, **ls.exe**) will be available in **$env:PATH**.
+
+## Third-party Dependencies
+
+- [Neovim](https://github.com/neovim/neovim/releases/latest): add **nvim.exe** to **$env:PATH**.
+- [CMake](https://github.com/Kitware/CMake/releases/latest): add **cmake.exe** to **$env:PATH**.
+- [Python3](https://www.python.org/downloads/windows/): manually copy **python.exe** as **python3.exe**, then add **python3.exe** to **$env:PATH** (python3 Windows installer only provides **python.exe**).
+- [Node.js](https://nodejs.org/en/download/): add **node.exe**, **npm.exe** to **$env:PATH**.
+- [7-zip](https://www.7-zip.org/): add **7z.exe** to **$env:PATH**.
+- [Universal-ctags](https://github.com/universal-ctags/ctags-win32/releases): add **ctags.exe**, **readtags.exe** to **$env:PATH**.
+- [Rust](https://www.rust-lang.org/): add **rustc.exe**, **cargo.exe** to **$env:PATH**.
+
+> Use a package manager([chocolatey](https://chocolatey.org/), [scoop](https://scoop.sh/)) can be a better choice, just make sure they're available in **$env:PATH**.
+
 # Upgrade & Uninstall
