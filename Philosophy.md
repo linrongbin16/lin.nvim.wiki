@@ -2,7 +2,7 @@
 
 All done by one-line command (not for Windows now), and work out of the box.
 
-# IDE Features
+# IDE features
 
 - Modern UI: file explorer, opened buffers, icons, etc.
 - Colors and highlightings.
