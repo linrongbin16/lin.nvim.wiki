@@ -122,4 +122,9 @@ There's actually no upgrade in this config, please pull origin main and re-insta
      .\install.ps1
      ```
 
+2. Open Neovim and upgrade plugins.
+   ```vim
+   :Lazy update
+   ```
+
 # Uninstall
