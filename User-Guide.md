@@ -46,27 +46,27 @@ For macOS, ctrl+? works at the same time.
 
 ## Vim Keys
 
-### Save File
+1. Save File
 
-- `<Leader>ww` 🄽 - Save file without formatting, e.g. `:noa w<CR>`.
+   - `<Leader>ww` 🄽 - Save file without formatting, e.g. `:noa w<CR>`.
 
-### Quit
+2. Quit
 
-- `<Leader>qt` 🄽 - `:quit<CR>`.
-- `<Leader>qT` 🄽 - `:quit!<CR>`.
-- `<Leader>qa` 🄽 - `:qall<CR>`.
-- `<Leader>qA` 🄽 - `:qall!<CR>`.
+   - `<Leader>qt` 🄽 - `:quit<CR>`.
+   - `<Leader>qT` 🄽 - `:quit!<CR>`.
+   - `<Leader>qa` 🄽 - `:qall<CR>`.
+   - `<Leader>qA` 🄽 - `:qall!<CR>`.
 
-### Folding
+3. Folding
 
-- `<Leader>zz` 🄽 - Toggle folding.
+   - `<Leader>zz` 🄽 - Toggle folding.
 
-### Copy/paste Across Difference Instances
+4. Copy/paste Across Difference Instances
 
-> Copy/paste across different Neovim instances through a remote ssh could be difficult, here introduce two shortcuts using local cache:
+   > Copy/paste across different Neovim instances through a remote ssh could be difficult, here introduce two shortcuts using local cache:
 
-- `<Leader>y` 🅇 - Copy selected text to `~/.nvim/.copypaste`.
-- `<Leader>p` 🄽 - Paste from `~/.nvim/.copypaste` to current cursor.
+   - `<Leader>y` 🅇 - Copy selected text to `~/.nvim/.copypaste`.
+   - `<Leader>p` 🄽 - Paste from `~/.nvim/.copypaste` to current cursor.
 
 # UI
 
@@ -75,34 +75,34 @@ For macOS, ctrl+? works at the same time.
 Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
 Here're some most useful keys:
 
-### Operation
+1. Operation
 
-- `a` (default) 🄽 - Create a file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory. You can also use `A` (default) to create a directory without slash.
-- `d` (default) 🄽 - Delete.
-- `c` (default) 🄽 - Copy.
-- `x` (default) 🄽 - Cut.
-- `p` (default) 🄽 - Paste from previously `c`/`x`.
-- `r`/`m` (default) 🄽 - Rename/move a file/directory.
-- `R` (default) 🄽 - Refresh.
-- `P` (old) => `<C-l>` (new) 🄽 - Toggle preview.
+   - `a` (default) 🄽 - Create a file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory. You can also use `A` (default) to create a directory without slash.
+   - `d` (default) 🄽 - Delete.
+   - `c` (default) 🄽 - Copy.
+   - `x` (default) 🄽 - Cut.
+   - `p` (default) 🄽 - Paste from previously `c`/`x`.
+   - `r`/`m` (default) 🄽 - Rename/move a file/directory.
+   - `R` (default) 🄽 - Refresh.
+   - `P` (old) => `<C-l>` (new) 🄽 - Toggle preview.
 
-### Edit
+2. Edit
 
-- `C`/`<space>` (old) => `h` (new) 🄽 - Collapse current directory.
-- `w` (old) => `l` (new) 🄽 - Expand directory or open file. You can also use `o`/`Enter` (default) to open file.
-- `z` (old) => `E`/`W` (new) 🄽 - Expand/Close all directories.
-- `S` (old) => `<C-w>s` (new) 🄽 - Open file in split.
-- `s` (old) => `<C-w>v` (new) 🄽 - Open file in vsplit.
-- `t` (old) => `<C-w>t` (new) 🄽 - Open file in new tab.
+   - `C`/`<space>` (old) => `h` (new) 🄽 - Collapse current directory.
+   - `w` (old) => `l` (new) 🄽 - Expand directory or open file. You can also use `o`/`Enter` (default) to open file.
+   - `z` (old) => `E`/`W` (new) 🄽 - Expand/Close all directories.
+   - `S` (old) => `<C-w>s` (new) 🄽 - Open file in split.
+   - `s` (old) => `<C-w>v` (new) 🄽 - Open file in vsplit.
+   - `t` (old) => `<C-w>t` (new) 🄽 - Open file in new tab.
 
-### Other
+3. Other
 
-- `/` (old) => `f` (changed) 🄽 - Filter files.
-- `<C-x>` (old) => `<C-f>` (new) 🄽 - Clear files filter. `#` (default) is removed.
-- `e` (old) => `<Leader>.`/`<Leader>,` (new) 🄽 - Resize explorer width bigger/smaller.
-- `]c`/`[c` (new) 🄽 - Go to next(👇)/previous(👆) git item.
-- `q` (default) 🄽 - Quit.
-- `?` (default) 🄽 - Toggle help.
+   - `/` (old) => `f` (changed) 🄽 - Filter files.
+   - `<C-x>` (old) => `<C-f>` (new) 🄽 - Clear files filter. `#` (default) is removed.
+   - `e` (old) => `<Leader>.`/`<Leader>,` (new) 🄽 - Resize explorer width bigger/smaller.
+   - `]c`/`[c` (new) 🄽 - Go to next(👇)/previous(👆) git item.
+   - `q` (default) 🄽 - Quit.
+   - `?` (default) 🄽 - Toggle help.
 
 For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
 
@@ -111,20 +111,20 @@ For full key mappings, please refer to neo-tree's [default-mappings](https://git
 Supported by [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) and [vim-bbye](https://github.com/moll/vim-bbye).
 Here're some most useful keys:
 
-### Navigation
+1. Navigation
 
-- `<Leader>1` ~ `<Leader>9`, `<Leader>0` 🄽 - Go to buffer-1 ~ buffer-9, and the last buffer.
-- `]b`/`[b` 🄽 - Go to next(👉)/previous(👈) buffer.
-- `<Leader>bd`/`<Leader>bD` 🄽 - Close current buffer by `:Bdelete`, or forcibly by `:Bdelete!`.
+   - `<Leader>1` ~ `<Leader>9`, `<Leader>0` 🄽 - Go to buffer-1 ~ buffer-9, and the last buffer.
+   - `]b`/`[b` 🄽 - Go to next(👉)/previous(👈) buffer.
+   - `<Leader>bd`/`<Leader>bD` 🄽 - Close current buffer by `:Bdelete`, or forcibly by `:Bdelete!`.
 
-### Move/Re-order
+2. Move/Re-order
 
-- `<Leader>.`/`<Leader>,` 🄽 - Move/re-order current buffer to next(👉)/previous(👈) position.
+   - `<Leader>.`/`<Leader>,` 🄽 - Move/re-order current buffer to next(👉)/previous(👈) position.
 
-### Mouse
+3. Mouse
 
-- `<LeftMouse>` 🄽 - Go to target buffer.
-- `<RightMouse>` 🄽 - Close target buffer.
+   - `<LeftMouse>` 🄽 - Go to target buffer.
+   - `<RightMouse>` 🄽 - Close target buffer.
 
 ## Highlight Words
 
@@ -156,22 +156,22 @@ Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 
 Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim#symbol-navigation)).
 
-### For list window (on the right)
+1. For list window (on the right)
 
-- `j`/`k` (default) and `<Down>`/`<Up>` (default) 🄽 - Navigate to next(👇)/previous(👆) item.
-- `<Tab>`/`<S-Tab>` (default) 🄽 - Navigate to next(👇)/previous(👆) group(by file).
-- `o`/`<Enter>` (default) 🄽 - Open item.
-- `s` (old) => `<C-w>s` (new) 🄽 - Open item in split.
-- `v` (old) => `<C-w>v` (new) 🄽 - Open item in vsplit.
-- `t` (old) => `<C-w>t` (new) 🄽 - Open item in new tab.
-- `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go to preview window.
-- `q`/`Q`/`<Esc>` (default) 🄽 - Quit.
+   - `j`/`k` (default) and `<Down>`/`<Up>` (default) 🄽 - Navigate to next(👇)/previous(👆) item.
+   - `<Tab>`/`<S-Tab>` (default) 🄽 - Navigate to next(👇)/previous(👆) group(by file).
+   - `o`/`<Enter>` (default) 🄽 - Open item.
+   - `s` (old) => `<C-w>s` (new) 🄽 - Open item in split.
+   - `v` (old) => `<C-w>v` (new) 🄽 - Open item in vsplit.
+   - `t` (old) => `<C-w>t` (new) 🄽 - Open item in new tab.
+   - `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go to preview window.
+   - `q`/`Q`/`<Esc>` (default) 🄽 - Quit.
 
-### For preview window (on the left)
+2. For preview window (on the left)
 
-- `<Tab>`/`<S-Tab>` (old) are removed. You need to go back to list window before jump to next/previous group.
-- `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go back to list window.
-- `Q` (default) 🄽 - Quit.
+   - `<Tab>`/`<S-Tab>` (old) are removed. You need to go back to list window before jump to next/previous group.
+   - `<Leader>l` (old) => `<C-l>` (new) 🄽 - Go back to list window.
+   - `Q` (default) 🄽 - Quit.
 
 For full key mappings list, please refer to glance's [default-mappings](https://github.com/DNLHC/glance.nvim).
 
