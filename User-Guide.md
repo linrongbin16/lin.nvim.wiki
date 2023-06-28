@@ -106,7 +106,7 @@ Here're some most useful keys:
 
 For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
 
-## Tabline/Bufferline
+## Tabline/Buffers
 
 Supported by [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) and [vim-bbye](https://github.com/moll/vim-bbye).
 Here're some most useful keys:
