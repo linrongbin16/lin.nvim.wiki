@@ -105,3 +105,36 @@ Here're some most useful keys:
 - `?` (default) 🄽 - Toggle help.
 
 For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
+
+## Tabline/Bufferline
+
+Supported by [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) and [vim-bbye](https://github.com/moll/vim-bbye).
+Here're some most useful keys:
+
+### Navigation
+
+- `<Leader>1` ~ `<Leader>9`, `<Leader>0` 🄽 - Go to buffer-1 ~ buffer-9, and the last buffer.
+- `]b`/`[b` 🄽 - Go to next(👉)/previous(👈) buffer.
+- `<Leader>bd`/`<Leader>bD` 🄽 - Close current buffer by `:Bdelete`, or forcibly by `:Bdelete!`.
+
+### Move/Re-order
+
+- `<Leader>.`/`<Leader>,` 🄽 - Move/re-order current buffer to next(👉)/previous(👈) position.
+
+### Mouse
+
+- `<LeftMouse>` 🄽 - Go to target buffer.
+- `<RightMouse>` 🄽 - Close target buffer.
+
+## Highlight Words
+
+Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim#highlight-words)).
+
+- `<Leader>hw` 🄽 🅅 - Toggle highlight on cursor word.
+- `<Leader>hW` 🄽 - Clear all highlight words.
+- `<Leader>hn` 🄽 - Navigate to next(👇) highlight word.
+- `<Leader>hN` 🄽 - Navigate to previous(👆) highlight word.
+
+## GUI Font
+
+Patched-font [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases) is used by default. Please configure GUI font in [cfg/other.vim](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/cfg/other.vim#L2).
