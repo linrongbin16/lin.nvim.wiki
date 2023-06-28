@@ -23,10 +23,10 @@ The **install.sh** installs third-party dependencies with system package manager
   - [Rust](https://www.rust-lang.org/) and modern commands: [rg](https://github.com/BurntSushi/ripgrep), [fd](https://github.com/sharkdp/fd), [bat](https://github.com/sharkdp/bat).
   - [Python3](https://www.python.org/)(python2 is not supported) and [pynvim](https://pypi.org/project/pynvim/) package.
   - [Node.js](https://nodejs.org/) and [neovim](https://www.npmjs.com/package/neovim) package.
-  - Download tools: [curl](https://curl.se/), [wget](https://www.gnu.org/software/wget/).
-  - Unzip tools: [unzip](https://linux.die.net/man/1/unzip), [gzip](https://www.gnu.org/software/gzip/), [7-zip](https://www.7-zip.org/).
-  - Tags: [universal-ctags](https://github.com/universal-ctags/ctags).
-  - Patched-fonts: [hack nerd font](https://github.com/ryanoasis/nerd-fonts/releases/latest).
+- Download tools: [curl](https://curl.se/), [wget](https://www.gnu.org/software/wget/).
+- Unzip tools: [unzip](https://linux.die.net/man/1/unzip), [gzip](https://www.gnu.org/software/gzip/), [7-zip](https://www.7-zip.org/).
+- Tags: [universal-ctags](https://github.com/universal-ctags/ctags).
+- Patched-fonts: [hack nerd font](https://github.com/ryanoasis/nerd-fonts/releases/latest).
 
 # Windows
 
