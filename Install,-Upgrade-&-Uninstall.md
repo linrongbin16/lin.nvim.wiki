@@ -4,7 +4,7 @@
 git clone https://github.com/linrongbin16/lin.nvim ~/.nvim && cd ~/.nvim && ./install.sh
 ```
 
-And that's all of it!
+And that's all of it.
 
 ## Support Platforms
 
