@@ -99,4 +99,27 @@ cd $env:USERPROFILE\.nvim
 
    ![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/5ee9afb4-2fdc-4d46-936c-bc347712fe63)
 
-# Upgrade & Uninstall
+# Upgrade
+
+There's actually no upgrade in this config, please pull origin main and re-install.
+
+1. Pull latest origin main.
+
+   - For MacOS/Linux:
+
+     ```bash
+rm -rf ~/.nvim/lazy && rm -rf ~/.nvim/mason
+cd ~/.nvim && git pull origin main && ./install.sh
+     ```
+
+   - For Windows:
+
+     ```powetshell
+rm $env:USERPROFILE\.nvim\lazy
+rm $env:USERPROFILE\.nvim\mason
+cd $env:USERPROFILE\.nvim
+git pull origin main
+.\install.ps1
+     ```
+
+# Uninstall
