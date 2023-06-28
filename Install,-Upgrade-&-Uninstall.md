@@ -126,3 +126,9 @@ cd $env:USERPROFILE\.nvim
    ```
 
 # Uninstall
+
+Remove below directories:
+
+- `~/.nvim` (`$env:USERPROFILE\.nvim` on Windows).
+- `~/.config/nvim` (`$env:USERPROFILE\AppData\Local\nvim` on Windows), or check `:lua print(vim.fn.stdpath('config'))` in Neovim.
+- `~/.local/share/nvim` (`$env:USERPROFILE\AppData\Local\nvim-data` on Windows), or check `:lua print(vim.fn.stdpath('data'))` in Neovim.
