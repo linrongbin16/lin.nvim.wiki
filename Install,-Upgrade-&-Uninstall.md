@@ -30,4 +30,35 @@ The **install.sh** installs third-party dependencies with system package manager
 
 # Windows
 
+> Please choose x86_64 for all below dependencies.
+
+## Developer Mode
+
+Enable [developer mode](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development#activate-developer-mode) for Windows.
+
+## Visual Studio
+
+Install [Visual Studio](https://www.visualstudio.com/) with the below 2 components:
+
+- .NET Desktop Development
+- Desktop development with C++
+
+![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/bca811b5-8b1a-42c0-9283-c38e75f2f06a)
+
+## Git for Windows
+
+Install [Git for Windows Setup](https://git-scm.com/downloads) with the below 3 options:
+
+- In **Select Components**, select **Associate .sh files to be run with Bash**.
+  
+  ![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/aade2c99-4e84-4c5b-bfca-196ae80bd2ee)
+
+- In **Adjusting your PATH environment**, select **Use Git and optional Unix tools from the Command Prompt**.
+  
+  ![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/07c21962-650a-45e9-bb31-a1bdd045e184)
+
+- In **Configuring the terminal emulator to use with Git Bash**, select **Use Windows's default console window**.
+  
+  ![image](https://github.com/linrongbin16/lin.nvim/assets/6496887/612abfc3-a3b7-40a0-8db0-7364264d7ad3)
+
 # Upgrade & Uninstall
