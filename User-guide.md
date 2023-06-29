@@ -128,7 +128,7 @@ Here're some most useful keys:
 
 ## Highlight words
 
-Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim#highlight-words)).
+Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim/wiki/Features#highlight-words)).
 
 - `<Leader>hw` 🄽 🅅 - Toggle highlight on cursor word.
 - `<Leader>hW` 🄽 - Clear all highlight words.
@@ -154,7 +154,7 @@ Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 
 ## Symbol navigation
 
-Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim#symbol-navigation)).
+Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim/wiki/Features#symbol-navigation)).
 
 1. For list window (on the right)
 
@@ -354,7 +354,7 @@ Configure [lua/repo/linrongbin16/lspformatter-nvim/config.lua](https://github.co
 
 # Search
 
-Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.vim](https://github.com/linrongbin16/fzfx.vim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim#global-search-on-both-files-and-text)).
+Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.vim](https://github.com/linrongbin16/fzfx.vim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim/wiki/Features#global-search-on-both-files-and-text)).
 
 Here're some most useful keys:
 
