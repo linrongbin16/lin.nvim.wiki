@@ -351,3 +351,109 @@ Configure [lua/repo/linrongbin16/lspformatter-nvim/config.lua](https://github.co
 - [mason.nvim - Mason Package Index](https://github.com/williamboman/mason.nvim/blob/main/PACKAGES.md) for full LSP servers list.
 - [mason-lspconfig.nvim - Available LSP servers](https://github.com/williamboman/mason-lspconfig.nvim#available-lsp-servers) for available mason LSP servers list.
 - [null-ls - BUILTINS](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) for all null-ls builtin configs.
+
+# Search
+
+Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.vim](https://github.com/linrongbin16/fzfx.vim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim#global-search-on-both-files-and-text)).
+
+Here're some most useful keys:
+
+- `<C-l>` 🄽 - Toggle preview.
+- `<C-t>` 🄽 - Open in new tab.
+- `<C-s>` 🄽 - Open in split.
+- `<C-v>` 🄽 - Open in vsplit.
+
+## Live grep
+
+- `<Space>l` 🄽 🅇 - Live grep, respect ignored and hidden files.
+
+   > Add `--` flag to append additional options to `rg`, for example: `lin -- --iglob *.lua` to search on only lua files.
+
+- `<Space>ul` 🄽 🅇 - Unrestricted (`--no-ignore --hidden`) live grep.
+- `<Space>w` 🄽 - Live grep by cursor word, respect ignored and hidden files.
+- `<Space>uw` 🄽 - Unrestricted (`--no-ignore --hidden`) live grep by cursor word.
+
+## Files
+
+- `<Space>f` 🄽 - Search files, respect ignored and hidden files.
+- `<Space>uf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files.
+
+## Buffers
+
+- `<Space>b` 🄽 - Search buffers.
+
+## Git
+
+- `<Space>gf` 🄽 - Search git files.
+- `<Space>gc` 🄽 - Search git commits.
+- `<Space>gbc` 🄽 - Search git commits on current buffer.
+- `<Space>gbr` 🄽 - Search git branches.
+- `<Space>gs` 🄽 - Search git status.
+
+## Vim
+
+- `<Space>cm` 🄽 - Search vim commands.
+- `<Space>tg` 🄽 - Search vim tags.
+- `<Space>ch` 🄽 - Search vim commnd history.
+- `<Space>sh` 🄽 - Search vim search history.
+- `<Space>mk` 🄽 - Search vim marks.
+- `<Space>km` 🄽 - Search vim key mappings.
+
+# Editing Improvements
+
+## Key bindings
+
+Supported by [which-key.nvim](https://github.com/folke/which-key.nvim).
+
+Here're some most useful keys:
+
+- `<Leader>wk` 🄽 - Open which-key by `:WhichKey `.
+
+## Cursor motion
+
+There're two cursor motion modes supported by [leap.nvim](https://github.com/ggandor/leap.nvim) and [hop.nvim](https://github.com/phaazon/hop.nvim).
+
+For leap, key mappings are defined via the default configs, here're some most useful keys:
+
+- `s`/`S` 🄽 - Jump forward(👇)/backward(👆).
+- `x`/`X` 🅇 - Jump forward(👇)/backward(👆).
+
+For hop, key mappings are defined according to its predecessor [vim-easymotion](https://github.com/easymotion/vim-easymotion):
+
+- `<Leader>f{char}` 🄽 🅇 - Move forward(👇) by a single `{char}`.
+- `<Leader>F{char}` 🄽 🅇 - Move backward(👆) by a single `{char}`.
+- `<Leader>s{char}{char}` 🄽 🅇 - Move forward(👇) by two consequent `{char}{char}`.
+- `<Leader>S{char}{char}` 🄽 🅇 - Move backward(👆) by two consequent `{char}{char}`.
+
+And improved `jklh` like movements:
+
+- `<Leader>j` 🄽 🅇 - Move down(👇) by lines.
+- `<Leader>k` 🄽 🅇 - Move up(👆) by lines.
+- `<Leader>l{char}` 🄽 🅇 - Move right(👉) on current line, by a single `{char}`.
+- `<Leader>h{char}` 🄽 🅇 - Move left(👈) on current line, by a single `{char}`.
+
+## Git
+
+- `]c`/`[c` 🄽 - Go to next(👇)/previous(👆) git hunk in current buffer.
+- `<Leader>gb` 🄽 - Toggle git blame info on current line.
+- `<Leader>gl`/`<Leader>gL` 🄽 🅇 - Copy git link to clipboard, or open in default browser.
+
+## Easier comment
+
+Supported by [Comment.nvim](https://github.com/numToStr/Comment.nvim).
+
+## Easier repeat
+
+Better repeat(.) operation, supported by [vim-repeat](https://github.com/tpope/vim-repeat).
+
+## Easier surroundings (on quotes/brackets)
+
+Supported by [nvim-surround](https://github.com/kylechui/nvim-surround).
+
+## Easier matching (by brackets/parentheses/HTML tags)
+
+Supported by [vim-matchup](https://github.com/andymass/vim-matchup).
+
+## Auto pair & close tag
+
+Supported by [nvim-autopairs](https://github.com/windwp/nvim-autopairs) and [vim-closetag](https://github.com/alvan/vim-closetag).
