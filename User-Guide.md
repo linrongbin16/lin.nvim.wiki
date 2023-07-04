@@ -14,9 +14,9 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 - _M_
 
-# Global keymaps
+# Global Keymaps
 
-## Ctrl/Cmd+? keys
+## Ctrl/Cmd+? Keys
 
 Ctrl/cmd+? follows the classic editors' behavior under Windows:
 
@@ -31,7 +31,7 @@ Ctrl/cmd+? follows the classic editors' behavior under Windows:
 
 For macOS, ctrl+? works at the same time.
 
-## Plugin keys
+## Plugin Keys
 
 - `<Leader>tr` 🄽 - Toggle file explorer by `:Neotree<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
@@ -44,7 +44,7 @@ For macOS, ctrl+? works at the same time.
 - `<Leader>wk` 🄽 - Open key binding cheat sheet by `:WhichKey` (normal mode), `:WhichKey '' v` (visual mode), `:WhichKey '' i` (insert mode).
 - `<Leader>gd` 🄽 - Generate document(annotation) by `:DogeGenerate<CR>`.
 
-## Vim keys
+## Vim Keys
 
 1. Save file
 
@@ -70,7 +70,7 @@ For macOS, ctrl+? works at the same time.
 
 # UI
 
-## File explorer
+## File Explorer
 
 Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
 Here're some most useful keys:
@@ -106,7 +106,7 @@ Here're some most useful keys:
 
 For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
 
-## Tabline/buffers
+## Tabline/Buffers
 
 Supported by [bufferline.nvim](https://github.com/akinsho/bufferline.nvim) and [vim-bbye](https://github.com/moll/vim-bbye).
 Here're some most useful keys:
@@ -126,7 +126,7 @@ Here're some most useful keys:
    - `<LeftMouse>` 🄽 - Go to target buffer.
    - `<RightMouse>` 🄽 - Close target buffer.
 
-## Highlight words
+## Highlight Words
 
 Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim/wiki/Features#highlight-words)).
 
@@ -135,13 +135,13 @@ Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out 
 - `<Leader>hn` 🄽 - Navigate to next(👇) highlight word.
 - `<Leader>hN` 🄽 - Navigate to previous(👆) highlight word.
 
-## GUI font
+## GUI Font
 
 Patched-font [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases) is used by default. Please configure GUI font in [cfg/other.vim](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/cfg/other.vim#L2).
 
-# IDE features
+# IDE Features
 
-## Auto-complete
+## Auto-Complete
 
 Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 
@@ -152,7 +152,7 @@ Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 - `<ESC>`/`<C-[>` 🄸 - Close suggestion.
 - `<C-f>`/`<C-b>` 🄸 - Navigate to next(👉)/previous(👈) snippet placeholder.
 
-## Symbol navigation
+## Symbol Navigation
 
 Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim/wiki/Features#symbol-navigation)).
 
@@ -175,19 +175,19 @@ Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check o
 
 For full key mappings list, please refer to glance's [default-mappings](https://github.com/DNLHC/glance.nvim).
 
-## Symbol helpers
+## Symbol Helpers
 
 - `K` 🄽 - Show hover information.
 - `<C-k>` 🄽 - Show signature help.
 - `<Leader>rn` 🄽 - Rename symbol.
 
-## Code format
+## Code Format
 
 Code format runs on file save asynchronous by default. To forcibly trigger code format:
 
 - `<Leader>cf` 🄽 🅇 - Synchronously format code in current buffer (normal mode) or on visual selections (visual mode).
 
-## Code action
+## Code Action
 
 - `<Leader>ca` 🄽 🅇 - Run code actions under cursor (normal mode) or on visual selections (visual mode).
 
@@ -200,7 +200,7 @@ Code format runs on file save asynchronous by default. To forcibly trigger code 
 
 > Configure these key mappings in [lua/cfg/lsp/basic.lua](https://github.com/linrongbin16/lin.nvim/blob/42b4c5ca0726608e77ea01303b15b6d75f679921/lua/cfg/lsp/basic.lua#L1).
 
-# LSP management
+# LSP Management
 
 Unlike [coc.nvim](https://github.com/neoclide/coc.nvim), there's no such all-in-one framework in Neovim's world.
 
@@ -228,7 +228,7 @@ Usually install a lsp server by `:Mason` (or `:LspInstall`/`:NullLsInstall`), an
 
 But in case you want more control on lsp server, please check out the following sections.
 
-### LSP server (installed via mason)
+### LSP Server (installed via mason)
 
 1. Ensure installed
    
@@ -336,7 +336,7 @@ return setup_handlers
 
 > `flow` LSP server is shipped with the `flow` cli, it doesn't exist in mason.
 
-### Format on save
+### Format on Save
 
 There's a conflict issue when multiple lsp servers trying to format code on save, which can damage the text content.
 
@@ -363,7 +363,7 @@ Here're some most useful keys:
 - `<C-s>` 🄽 - Open in split.
 - `<C-v>` 🄽 - Open in vsplit.
 
-## Live grep
+## Live Grep
 
 - `<Space>l` 🄽 🅇 - Live grep, respect ignored and hidden files.
 
@@ -401,7 +401,7 @@ Here're some most useful keys:
 
 # Editing Improvements
 
-## Key bindings
+## Key Bindings
 
 Supported by [which-key.nvim](https://github.com/folke/which-key.nvim).
 
@@ -409,7 +409,7 @@ Here're some most useful keys:
 
 - `<Leader>wk` 🄽 - Open which-key by `:WhichKey `.
 
-## Cursor motion
+## Cursor Motion
 
 There're two cursor motion modes supported by [leap.nvim](https://github.com/ggandor/leap.nvim) and [hop.nvim](https://github.com/phaazon/hop.nvim).
 
@@ -438,22 +438,22 @@ And improved `jklh` like movements:
 - `<Leader>gb` 🄽 - Toggle git blame info on current line.
 - `<Leader>gl`/`<Leader>gL` 🄽 🅇 - Copy git link to clipboard, or open in default browser.
 
-## Easier comment
+## Easier Comment
 
 Supported by [Comment.nvim](https://github.com/numToStr/Comment.nvim).
 
-## Easier repeat
+## Easier Repeat
 
 Better repeat(.) operation, supported by [vim-repeat](https://github.com/tpope/vim-repeat).
 
-## Easier surroundings (on quotes/brackets)
+## Easier Surroundings (on quotes/brackets)
 
 Supported by [nvim-surround](https://github.com/kylechui/nvim-surround).
 
-## Easier matching (by brackets/parentheses/HTML tags)
+## Easier Matching (by brackets/parentheses/HTML tags)
 
 Supported by [vim-matchup](https://github.com/andymass/vim-matchup).
 
-## Auto pair & close tag
+## Auto-pair & Close-tag
 
 Supported by [nvim-autopairs](https://github.com/windwp/nvim-autopairs) and [vim-closetag](https://github.com/alvan/vim-closetag).
