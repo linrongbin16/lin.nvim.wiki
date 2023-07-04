@@ -1,8 +1,8 @@
-# No manual
+# No Manual
 
 All done by one-line command (not for Windows now), and work out of the box.
 
-# IDE features
+# IDE Features
 
 - Modern UI: file explorer, opened buffers, icons, etc.
 - Colors and highlightings.
