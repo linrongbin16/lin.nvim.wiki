@@ -285,7 +285,7 @@ But in case you want more control on lsp server, please check out the following 
 
    > Remember to add `require('cfg.lsp.setup').on_attach` to each setup's `on_attach` option, to make sure the [barbecue winbar](https://github.com/utilyre/barbecue.nvim) working correctly.
 
-### Null-ls source (installed via null-ls)
+### Null-ls Source (installed via null-ls)
 
 1. Ensure installed
    
