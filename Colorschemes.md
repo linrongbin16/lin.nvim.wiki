@@ -22,7 +22,7 @@ Here're some of them:
 
 <img width="1170" alt="image" src="https://github.com/linrongbin16/lin.nvim/assets/6496887/6bd509b2-be9c-4d35-899f-85164fd4348d">
 
-# [Challenger deep](https://github.com/challenger-deep-theme/vim)
+# [Challenger Deep](https://github.com/challenger-deep-theme/vim)
 
 <img width="1170" alt="image" src="https://github.com/linrongbin16/lin.nvim/assets/6496887/d70dcb67-912e-4c5f-b6f8-98712eab66d2">
 
@@ -70,7 +70,7 @@ Here're some of them:
 
 <img width="1170" alt="image" src="https://github.com/linrongbin16/lin.nvim/assets/6496887/5cb711ac-48c1-4569-98ad-bd6b167a3a03">
 
-# [Rose-pine](https://github.com/rose-pine/neovim)
+# [Rose-Pine](https://github.com/rose-pine/neovim)
 
 <img width="1170" alt="image" src="https://github.com/linrongbin16/lin.nvim/assets/6496887/d83ada4a-ffd8-4f7e-9dd1-96baae7420e8">
 
