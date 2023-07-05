@@ -33,16 +33,16 @@ For macOS, ctrl+? works at the same time.
 
 ## Plugin Keys
 
-- `<Leader>tr` 🄽 - Toggle file explorer by `:Neotree<CR>`.
+- `<Leader>nt` 🄽 - Toggle file explorer by `:Neotree<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
-- `<Leader>ol` 🄽 - Toggle structure outlines(tags) by `:Vista!!<CR>`.
+- `<Leader>vs` 🄽 - Toggle structure outlines(tags) by `:Vista!!<CR>`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `:ClangdSwitchSourceHeader<CR>` (only enabled when clangd attached).
 - `<Leader>mp` 🄽 - Open markdown preview by `:MarkdownPreview<CR>`.
-- `<Leader>tm` 🄽 - Toggle float terminal by `:ToggleTerm<CR>`.
+- `<Leader>tt` 🄽 - Toggle float terminal by `:ToggleTerm<CR>`.
 - `<Leader>ms` 🄽 - Open lsp server manager by `:Mason<CR>`.
 - `<Leader>lz` 🄽 - Open plugin manager by `:Lazy<CR>`.
 - `<Leader>wk` 🄽 - Open key binding cheat sheet by `:WhichKey` (normal mode), `:WhichKey '' v` (visual mode), `:WhichKey '' i` (insert mode).
-- `<Leader>gd` 🄽 - Generate document(annotation) by `:DogeGenerate<CR>`.
+- `<Leader>dg` 🄽 - Generate document(annotation) by `:DogeGenerate<CR>`.
 
 ## Vim Keys
 
