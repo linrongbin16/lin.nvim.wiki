@@ -59,6 +59,8 @@ The **install.sh** installs third-party dependencies with system package manager
    .\install.ps1
    ```
 
+   > Don't like [scoop](https://scoop.sh/) or want to manually control everything? Please check [Manually Install All Windows Dependencies](https://github.com/linrongbin16/lin.nvim/wiki/Manually-Install-All-Windows-Dependencies).
+
 ## Notice
 
 - If you are using WSL, `C:\Windows\System32\bash.exe` could lead you to WSL instead of the `bash.exe` from [Git for Windows](https://git-scm.com/). Make sure the git path is ahead of `C:\Windows\System32`, so git bash will be first detected (`wsl.exe` could connect to WSL as well so no need to worry about losing `C:\Windows\System32\bash.exe`).
