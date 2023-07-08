@@ -45,9 +45,7 @@ The **install.sh** installs third-party dependencies with system package manager
 
 3. Install [Git for Windows Setup](https://git-scm.com/downloads).
 
-4. Install patched GUI fonts: [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases).
-
-5. Run PowerShell command:
+4. Run PowerShell command:
 
    ```powershell
    # scoop
