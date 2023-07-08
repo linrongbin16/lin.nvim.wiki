@@ -46,11 +46,3 @@ After this step, `git.exe` and Linux built-in commands(such as `bash.exe`, `cp.e
 # Patched GUI Fonts
 
 - [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/releases).
-
-# Run PowerShell Command
-
-```powershell
-git clone https://github.com/linrongbin16/lin.nvim $env:USERPROFILE\.nvim
-cd $env:USERPROFILE\.nvim
-.\install.ps1
-```
