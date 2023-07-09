@@ -131,10 +131,10 @@ Here're some most useful keys:
 
 Supported by [vim-mark](https://github.com/inkarkat/vim-mark) (please check out [Features - Highlight words](https://github.com/linrongbin16/lin.nvim/wiki/Features#highlight-words)).
 
-- `<Leader>hw` 🄽 🅅 - Toggle highlight on cursor word.
-- `<Leader>hW` 🄽 - Clear all highlight words.
-- `<Leader>hn` 🄽 - Navigate to next(👇) highlight word.
-- `<Leader>hN` 🄽 - Navigate to previous(👆) highlight word.
+- `<Leader>mk` 🄽 🅅 - Toggle highlight mark on cursor word.
+- `<Leader>mK` 🄽 - Clear all highlight marks.
+- `<Leader>mn` 🄽 - Navigate to next(👇) highlight mark.
+- `<Leader>mN` 🄽 - Navigate to previous(👆) highlight mark.
 
 ## GUI Font
 
