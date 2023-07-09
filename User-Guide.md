@@ -422,6 +422,13 @@ Here're some most useful keys:
 
 - `<Leader>wk` 🄽 - Open which-key by `:WhichKey `.
 
+## Git
+
+- `]c`/`[c` 🄽 - Go to next(👇)/previous(👆) git hunk in current buffer.
+- `<Leader>lg` 🄽 - Open lazygit in terminal.
+- `<Leader>gb` 🄽 - Toggle git blame info on current line.
+- `<Leader>gl`/`<Leader>gL` 🄽 🅇 - Copy git link to clipboard, or open in default browser.
+
 ## Cursor Motion
 
 There're two cursor motion modes supported by [leap.nvim](https://github.com/ggandor/leap.nvim) and [hop.nvim](https://github.com/phaazon/hop.nvim).
@@ -444,12 +451,6 @@ And improved `jklh` like movements:
 - `<Leader>k` 🄽 🅇 - Move up(👆) by lines.
 - `<Leader>l{char}` 🄽 🅇 - Move right(👉) on current line, by a single `{char}`.
 - `<Leader>h{char}` 🄽 🅇 - Move left(👈) on current line, by a single `{char}`.
-
-## Git
-
-- `]c`/`[c` 🄽 - Go to next(👇)/previous(👆) git hunk in current buffer.
-- `<Leader>gb` 🄽 - Toggle git blame info on current line.
-- `<Leader>gl`/`<Leader>gL` 🄽 🅇 - Copy git link to clipboard, or open in default browser.
 
 ## Easier Comment
 
