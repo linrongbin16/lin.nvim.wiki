@@ -11,7 +11,7 @@ For now the support platforms are:
 - ArchLinux based Linux: use `pacman` as package manager.
 - Other *NIX such as gentoo, bsd are not supported yet.
 
-## Third-Party Dependencies List
+## Third-Party Dependencies
 
 - [Git](https://git-scm.com/).
 - [Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim).
