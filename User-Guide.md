@@ -373,18 +373,22 @@ Here're some most useful keys:
 
 ## Live Grep
 
-- `<Space>l` 🄽 🅇 - Live grep, respect ignored and hidden files.
+- `<Space>l` 🄽 🅇 - Live grep, respect ignored and hidden files. You can also search visual selected.
 
    > Add `--` flag to append additional options to `rg`, for example: `lin -- --iglob *.lua` to search on only lua files.
 
-- `<Space>ul` 🄽 🅇 - Unrestricted (`--no-ignore --hidden`) live grep.
-- `<Space>w` 🄽 - Live grep by cursor word, respect ignored and hidden files.
-- `<Space>uw` 🄽 - Unrestricted (`--no-ignore --hidden`) live grep by cursor word.
+- `<Space>ul` 🄽 🅇 - Unrestricted (`--no-ignore --hidden`) live grep. You can also search visual selected.
+- `<Space>wl` 🄽 - Live grep by cursor word, respect ignored and hidden files.
+- `<Space>uwl` 🄽 - Unrestricted (`--no-ignore --hidden`) live grep by cursor word.
+- `<Space>rl` 🄽 - Resume last live grep, include all above variants.
 
-## Files
+## Find Files
 
-- `<Space>f` 🄽 - Search files, respect ignored and hidden files.
-- `<Space>uf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files.
+- `<Space>f` 🄽 - Search files, respect ignored and hidden files. You can also search visual selected.
+- `<Space>uf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files. You can also search visual selected.
+- `<Space>wf` 🄽 - Search files by cursor word, respect ignored and hidden files.
+- `<Space>uwf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files by cursor word.
+- `<Space>rf` 🄽 - Resume last file searching, include all above variants.
 
 ## Buffers
 
@@ -400,6 +404,7 @@ Here're some most useful keys:
 
 ## Vim
 
+- `<Space>yh` 🄽 - Search yank ring history.
 - `<Space>cm` 🄽 - Search vim commands.
 - `<Space>tg` 🄽 - Search vim tags.
 - `<Space>ch` 🄽 - Search vim commnd history.
