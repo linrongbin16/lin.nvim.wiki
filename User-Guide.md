@@ -155,7 +155,14 @@ Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
 
 ## Symbol Navigation
 
-Supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim/wiki/Features#symbol-navigation)).
+- `gd` 🄽 - Go to definitions. You can also use `gD` to go to declarations.
+- `gr` 🄽 - Go to references.
+- `gi` 🄽 - Go to implementations.
+- `gt` 🄽 - Go to type definitions.
+
+And there will popup a preview window, supported by [glance.nvim](https://github.com/DNLHC/glance.nvim) (please check out [Features - Symbol navigation](https://github.com/linrongbin16/lin.nvim/wiki/Features#symbol-navigation)).
+
+While in the preview window, here're some most useful keys:
 
 1. For list window (on the right)
 
