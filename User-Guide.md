@@ -37,6 +37,7 @@ For macOS, ctrl+? works at the same time.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
 - `<Leader>vs` 🄽 - Toggle structure outlines(tags) by `:Vista!!<CR>`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `:ClangdSwitchSourceHeader<CR>` (only enabled when clangd attached).
+- `<Leader>lg` 🄽 - Open lazygit by `:Lazygit<CR>`.
 - `<Leader>mp` 🄽 - Open markdown preview by `:MarkdownPreview<CR>`.
 - `<Leader>tt` 🄽 - Toggle float terminal by `:ToggleTerm<CR>`.
 - `<Leader>ms` 🄽 - Open lsp server manager by `:Mason<CR>`.
@@ -65,8 +66,8 @@ For macOS, ctrl+? works at the same time.
 
    > Copy/paste across different Neovim instances through a remote ssh could be difficult, here introduce two shortcuts using local cache:
 
-   - `<Leader>y` 🅇 - Copy selected text to `~/.nvim/.copypaste`.
-   - `<Leader>p` 🄽 - Paste from `~/.nvim/.copypaste` to current cursor.
+   - `<Leader>yy` 🅇 - Copy visual selected to `~/.nvim/.copypaste`.
+   - `<Leader>pp` 🄽 - Paste from `~/.nvim/.copypaste` to current cursor.
 
 # UI
 
@@ -78,7 +79,7 @@ Here're some most useful keys:
 1. Operation
 
    - `a` (default) 🄽 - Create a file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory. You can also use `A` (default) to create a directory without slash.
-   - `d` (default) 🄽 - Delete.
+   - `d` (default) 🄽 - Moving to trash can. You can also use `D` to delete, e.g. `rm`.
    - `c` (default) 🄽 - Copy.
    - `x` (default) 🄽 - Cut.
    - `p` (default) 🄽 - Paste from previously `c`/`x`.
