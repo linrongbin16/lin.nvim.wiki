@@ -35,7 +35,7 @@ For macOS, ctrl+? works at the same time.
 
 - `<Leader>nt` 🄽 - Toggle file explorer by `:Neotree<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
-- `<Leader>vs` 🄽 - Toggle structure outlines(tags) by `:Vista!!<CR>`.
+- `<Leader>ar` 🄽 - Toggle structure/symbols outlines by `:AerialToggle!<CR>`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `:ClangdSwitchSourceHeader<CR>` (only enabled when clangd attached).
 - `<Leader>lg` 🄽 - Open lazygit by `:Lazygit<CR>`.
 - `<Leader>mp` 🄽 - Open markdown preview by `:MarkdownPreview<CR>`.
@@ -43,7 +43,7 @@ For macOS, ctrl+? works at the same time.
 - `<Leader>ms` 🄽 - Open lsp server manager by `:Mason<CR>`.
 - `<Leader>lz` 🄽 - Open plugin manager by `:Lazy<CR>`.
 - `<Leader>wk` 🄽 - Open key binding cheat sheet by `:WhichKey` (normal mode), `:WhichKey '' v` (visual mode), `:WhichKey '' i` (insert mode).
-- `<Leader>dg` 🄽 - Generate document(annotation) by `:DogeGenerate<CR>`.
+- `<Leader>ng` 🄽 - Generate document/annotation by `:Neogen<CR>`.
 
 ## Vim Keys
 
@@ -422,7 +422,7 @@ Here're some most useful keys:
 
 - `<Leader>wk` 🄽 - Open which-key by `:WhichKey `.
 
-## Git
+## Git Integration
 
 - `]c`/`[c` 🄽 - Go to next(👇)/previous(👆) git hunk in current buffer.
 - `<Leader>lg` 🄽 - Open lazygit in terminal.
