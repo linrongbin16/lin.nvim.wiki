@@ -35,7 +35,7 @@ Try to support the most popular OS in the last 2 years (e.g. latest ubuntu-lts).
 - Initial letter of each word as key mapping sequence.
 - Same prefix for the same group of functionality.
 - Fewer keys for higher frequency.
-- Following classic, popular behavior, or plugin author's recommendation.
+- Follow classic, popular behavior, or plugin author's recommendation.
 
 Specifically, we have the below rules:
 
