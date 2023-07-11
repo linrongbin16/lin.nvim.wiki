@@ -26,8 +26,7 @@ All done by one-line command (not for Windows now), and work out of the box.
 
 # Compatibility
 
-No effort is spent on maintaining Neovim's backward compatibility, assume this config always running on the [latest stable neovim]
-(https://github.com/neovim/neovim/wiki/Installing-Neovim).
+No effort is spent on maintaining Neovim's backward compatibility, assume this config always running on the [latest stable neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim).
 
 Try to support the most popular OS in the last 2 years(e.g. latest ubuntu-lts).
 
