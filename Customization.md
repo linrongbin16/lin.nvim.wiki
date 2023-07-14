@@ -21,4 +21,5 @@ Before this section, please also check out [User Guide - LSP Management](https:/
 
 There are also several hooks for lsp server management:
 
-- [mason-lspconfig-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua): Used by `mason-lspconfig.nvim`, working along with `mason.nvim`. It helps you auto install the LSP servers that you always need, thus you don't need to open `:Mason` window and manually install them.
+- [mason-lspconfig-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua): Used by `mason-lspconfig.nvim`, working with `mason.nvim`. It helps you auto install the LSP servers that you always need, thus you don't need to open `:Mason` window and manually install them.
+- [mason-lspconfig-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua): Used by `mason-lspconfig.nvim`, working with `mason.nvim`. It helps you auto configure the `setup_handler` for the LSP servers, thus you don't need to manually write all the `setup_handler` for each LSP servers.
