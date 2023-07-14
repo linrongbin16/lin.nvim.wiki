@@ -14,3 +14,11 @@ Once you add a new plugin, you may also need to configure it:
 - [init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/airblade/vim-gitgutter/init.lua): The `init` plugin spec used by lazy (please checkout [Plugin Spec](https://github.com/folke/lazy.nvim#-plugin-spec)), load when lazy start. Usually it defines the global vim variables for a plugin. You can also use the vimscript version [init.vim](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/junegunn/fzf-vim/init.vim).
 - [config.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/DNLHC/glance-nvim/config.lua): The `config` plugin spec used by lazy, load before lazy loading the plugin. Usually it defines the `setup` for a lua plugin. You can also use the vimscript version `config.vim`.
 - [keys.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/airblade/vim-gitgutter/keys.lua): The `keys` plugin spec used by lazy, lazy will trigger the plugin lazy loading when you first use these keys (super helpful for lazy loading plugins and speed up the startup time). For the existed plugin keys, if you want to add more key mappings, you can also add the `user_keys.lua`, it's will be also added to lazy just like the `plugins/users.lua`.
+
+# LSP Server Management
+
+Before this section, please also check out [User Guide - LSP Management](https://github.com/linrongbin16/lin.nvim/wiki/User-Guide#lsp-management).
+
+There are also several hooks for lsp server management:
+
+- [mason-lspconfig-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua): Used by `mason-lspconfig.nvim`, working along with `mason.nvim`. It helps you auto install the LSP servers that you always need, thus you don't need to open `:Mason` window and manually install them.
