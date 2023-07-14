@@ -445,12 +445,10 @@ For hop, key mappings are defined according to its predecessor [vim-easymotion](
 - `<Leader>s{char}{char}` 🄽 🅇 - Move forward(👇) by two consequent `{char}{char}`.
 - `<Leader>S{char}{char}` 🄽 🅇 - Move backward(👆) by two consequent `{char}{char}`.
 
-And improved `jklh` like movements:
+And improved `jk` like line-wise movements:
 
 - `<Leader>j` 🄽 🅇 - Move down(👇) by lines.
 - `<Leader>k` 🄽 🅇 - Move up(👆) by lines.
-- `<Leader>l{char}` 🄽 🅇 - Move right(👉) on current line, by a single `{char}`.
-- `<Leader>h{char}` 🄽 🅇 - Move left(👈) on current line, by a single `{char}`.
 
 ## Easier Comment
 
