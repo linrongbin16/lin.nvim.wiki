@@ -20,7 +20,7 @@ Once you add a new plugin, you may also need to configure it:
 
 # LSP Server Management
 
-Before this section, please also check out [User Guide - LSP Management](https://github.com/linrongbin16/lin.nvim/wiki/User-Guide#lsp-management).
+> Before this section, please also check out [User Guide - LSP Management](https://github.com/linrongbin16/lin.nvim/wiki/User-Guide#lsp-management).
 
 There are also several hooks for lsp server management:
 
