@@ -15,7 +15,7 @@ Once you add a new plugin, you may also need to configure it:
 - [config.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/DNLHC/glance-nvim/config.lua): The `config` plugin spec used by lazy, load before lazy loading the plugin. Usually it defines the `setup` for a lua plugin. You can also use the vimscript version `config.vim`.
 - [keys.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/airblade/vim-gitgutter/keys.lua): The `keys` plugin spec used by lazy, lazy will trigger the plugin lazy loading when you first use these keys (super helpful for lazy loading plugins and speed up the startup time). For the existed plugin keys, if you want to add more key mappings, you can also add the `user_keys.lua`, it's will be also added to lazy just like the `plugins/users.lua`.
 
-> Warning: plugin configurations are organized in the path `lua/configs/{author}/{repository}`, since some plugins are named with `.nvim` suffix, and dot (`.`) are recognized as path delimiter in lua module.
+> Warning: plugin configurations are organized in the directory `lua/configs/{author}/{repository}`, since some plugins are named with `.nvim` suffix, and dot (`.`) are recognized as path delimiter in lua module.
 > Thus you need to rename the `.` with `-` to solve this issue. For example the [DNLHC/glance.nvim config](https://github.com/linrongbin16/lin.nvim/tree/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/DNLHC/glance-nvim).
 
 # LSP Server Management
