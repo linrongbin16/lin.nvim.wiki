@@ -8,6 +8,8 @@ There are several hooks provided for user customization.
 
 # Plugin Hooks
 
+## Plugins List
+
 - [plugins/users.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/users_sample.lua): You can add additional plugins here. It will be managed by [lazy.nvim](https://github.com/folke/lazy.nvim) along with builtin plugins [plugins/init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/init.lua) and colorschemes [plugins/color.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/colors.lua).
 
 > TODO: plugins blacklist
@@ -18,6 +20,8 @@ There are several hooks provided for user customization.
 Or even you want to entirely replace the embed plugins with your own plugin list, please use:
 
 - [user_plugins.lua](https://github.com/linrongbin16/lin.nvim/blob/4f387e8e1a3b12e395fd1bab2be2662afa46188f/lua/user_plugins_sample.lua): The lazy plugin manager will first detect this `user_plugins` lua module, if it's loaded successfully, it will skip the entire embed `plugins` lua module (include `plugins.color` and `plugins.users`).
+
+## Plugin Configuration
 
 Once you add a new plugin, you may also need to configure it:
 - [init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/airblade/vim-gitgutter/init.lua): The `init` plugin spec used by lazy (please checkout [Plugin Spec](https://github.com/folke/lazy.nvim#-plugin-spec)), load when lazy start. Usually it defines the global vim variables for a plugin. You can also use the vimscript version [init.vim](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/configs/junegunn/fzf-vim/init.vim).
