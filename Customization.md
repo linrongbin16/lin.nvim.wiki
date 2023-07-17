@@ -12,10 +12,9 @@ There are several hooks provided for user customization.
 
 - [plugins/users.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/users_sample.lua): You can add additional plugins here. It will be managed by [lazy.nvim](https://github.com/folke/lazy.nvim) along with builtin plugins [plugins/init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/init.lua) and colorschemes [plugins/color.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/colors.lua).
 
-> TODO: plugins blacklist
-> But in case you want to disable some of the embed plugins, please use:
->
-> - [plugins_blacklist.lua]()
+But in case you want to disable some of the embed plugins, please use:
+
+- [user_plugins_blacklist.lua](https://github.com/linrongbin16/lin.nvim/blob/1471dd4882259bc3c59f11fc8aabd7d37df236a6/lua/user_plugins_blacklist_sample.lua#L1): The lazy plugin manager will disable items in this blacklist.
 
 Or even you want to entirely replace the embed plugins with your own plugin list, please use:
 
