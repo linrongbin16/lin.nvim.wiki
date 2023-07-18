@@ -20,7 +20,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 - `<Leader>nt` 🄽 - Toggle file explorer by `:Neotree<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
-- `<Leader>ar` 🄽 - Toggle structure/symbols outlines by `:AerialToggle!<CR>`.
+- `<Leader>vs` 🄽 - Toggle structure/symbols outlines by `:Vista!!<CR>`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `:ClangdSwitchSourceHeader<CR>` (only enabled when clangd attached).
 - `<Leader>lg` 🄽 - Open lazygit by `:Lazygit<CR>`.
 - `<Leader>mp` 🄽 - Open markdown preview by `:MarkdownPreview<CR>`.
