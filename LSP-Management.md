@@ -1,15 +1,22 @@
 Unlike [coc.nvim](https://github.com/neoclide/coc.nvim), there's no such all-in-one framework in Neovim's world.
 
-But with the help of [mason.nvim](https://github.com/williamboman/mason.nvim), [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
+But with the help of [nvim-cmp](https://github.com/hrsh7th/nvim-cmp), [mason.nvim](https://github.com/williamboman/mason.nvim), [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim), [neoconf.nvim](https://github.com/folke/neoconf.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
 
 ## Plugins List
 
 To bring lsp based auto-complete to user, quite a few plugins are assembled:
 
-- [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): Lsp servers configurations. Neovim's builtin lsp still needs lots of configurations to be out-of-box, this is a pre-requirement for all other lsp plugins.
-- [nvim-cmp](https://github.com/hrsh7th/nvim-cmp): Auto-complete engine. It collects completion sources from other extensions, and provides suggestions when user typing: [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp), [cmp-buffer](https://github.com/hrsh7th/cmp-buffer), [cmp-async-path](https://github.com/FelipeLema/cmp-async-path). [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline), [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip).
-- [mason.nvim](https://github.com/williamboman/mason.nvim): Lsp server management(add/remove/update). Usually you need to manually maintain compiler/interpreter for a specific language, and setup them via nvim-lspconfig. With this plugin, you can use `:Mason` to do all these things.
-- [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim): Working with mason, to ensure specific lsp servers installed and automatically setup them, to avoid duplicated `lspconfig[server].setup({...})`.
+- [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): Infrastructure for neovim lsp configurations, pre-requirement for all other lsp plugins.
+- [nvim-cmp](https://github.com/hrsh7th/nvim-cmp): Auto-complete engine, you have to collect complete sources from other extensions, then you can provide suggestions when user typing:
+  - [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp): collect from lsp servers.
+  - [cmp-buffer](https://github.com/hrsh7th/cmp-buffer): collect from vim buffers.
+  - [cmp-async-path](https://github.com/FelipeLema/cmp-async-path): collect from filesystem path.
+  - [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): collect from vim command-line.
+  - [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip): collect from snippet.
+- [mason.nvim](https://github.com/williamboman/mason.nvim): Lsp server management: install, remove and update. Usually you need to manually maintain lsp servers for programming language (`clangd`, `pyright`, `jsonls`, etc),  but with this plugin, now you can just type `:Mason` to finish all these things.
+- [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim): Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, now you can:
+  1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
+  2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
 - [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim): Provide extra formatter/linter/codeActions/diagnostics by injecting lsp server, with its sources.
 
   > Sometimes a lsp server is not enough, for example `pyright` doesn't provide formatters, while `black` and `isort` cannot be registered as a lsp server. In this case, we need to register them as null-ls sources, thus format code through language protocols. So does `pylint`, `eslint`, `prettier`, `grammarly`, etc.
