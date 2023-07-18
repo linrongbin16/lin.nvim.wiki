@@ -6,28 +6,52 @@ But with the help of [nvim-cmp](https://github.com/hrsh7th/nvim-cmp), [mason.nvi
 
 To bring lsp based auto-complete to user, quite a few plugins are assembled:
 
-- [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig): Infrastructure for neovim lsp configurations, pre-requirement for all other lsp plugins.
-- [nvim-cmp](https://github.com/hrsh7th/nvim-cmp): Auto-complete engine, you have to collect complete sources from other extensions, then you can provide suggestions when user typing:
-  - [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp): collect from lsp servers.
-  - [cmp-buffer](https://github.com/hrsh7th/cmp-buffer): collect from vim buffers.
-  - [cmp-async-path](https://github.com/FelipeLema/cmp-async-path): collect from filesystem path.
-  - [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): collect from vim command-line.
-  - [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip): collect from snippet.
-- [mason.nvim](https://github.com/williamboman/mason.nvim): Lsp server management: install, remove and update. Usually you need to manually maintain lsp servers for programming language (`clangd`, `pyright`, `jsonls`, etc),  but with this plugin, now you can just type `:Mason` to finish all these things.
-- [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim): Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, now you can:
-  1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
-  2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
-- [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim): Provide extra formatter/linter/codeActions/diagnostics by injecting lsp server, with its sources.
 
-  > Sometimes a lsp server is not enough, for example `pyright` doesn't provide formatters, while `black` and `isort` cannot be registered as a lsp server. In this case, we need to register them as null-ls sources, thus format code through language protocols. So does `pylint`, `eslint`, `prettier`, `grammarly`, etc.
+### [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
-- [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim): Working with null-ls and mason, to ensure null-ls sources installed via mason, and automatically setup null-ls sources.
+Infrastructure for neovim lsp configurations, pre-requirement for all other lsp plugins.
+
+### [nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
+
+Auto-complete engine, it collects complete sources from other extensions, then provides suggestions when user typing:
+
+- [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp): collect from lsp servers.
+- [cmp-buffer](https://github.com/hrsh7th/cmp-buffer): collect from vim buffers.
+- [cmp-async-path](https://github.com/FelipeLema/cmp-async-path): collect from filesystem path.
+- [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): collect from vim command-line.
+- [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip): collect from snippet.
+
+### [mason.nvim](https://github.com/williamboman/mason.nvim)
+
+Lsp server management: install, remove and update. Usually you need to manually maintain lsp servers for programming language (`clangd`, `pyright`, `jsonls`, etc).
+
+But with this plugin, now you can just type `:Mason` to finish all these things.
+
+### [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)
+
+Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, now you can:
+
+1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
+2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
+
+### [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim)
+
+Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
+
+Sometimes just a lsp server is not enough, for example `pyright` doesn't provide formatters, while `black` and `isort` cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus format code through language protocols. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
+
+### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
+
+Let `null-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can:
+
+1. Ensure `null-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
+2. Automatically register them as `null-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
 
 There're more UI improvement plugins leave to you to find out.
 
 ## Configuration
 
-Usually install a lsp server by `:Mason` (or `:LspInstall`/`:NullLsInstall`), and that's all!
+Usually all you need to install a lsp server is simply by one-line command `:Mason` (or `:LspInstall`/`:NullLsInstall`), and that's all!
 
 But in case you want more control on lsp server, please check out the following sections.
 
