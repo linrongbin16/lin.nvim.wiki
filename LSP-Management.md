@@ -55,56 +55,45 @@ Usually all you need to install a lsp server is simply by one-line command `:Mas
 
 But in case you want more control on lsp server, please check out the following sections.
 
-### LSP Server (installed via mason)
+### LSP Server
 
 1. Ensure installed
    
-   To ensure a specific server installed, configure [lua/repo/williamboman/mason-lspconfig-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/7abe4bc3b4eb250dc9bd21f9aaf37b4d4ca4b7c3/lua/repo/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua#L1). Here's an example:
+   To ensure a lsp server installed, configure the file [williamboman/mason-lspconfig-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua). Here's an example:
    ```lua
    local ensure_installed = {
-     "clangd", -- c/c++
-     "pyright", -- python
      "lua_ls", -- lua
      "vimls", -- vim
-     "tsserver", -- js/ts
-     "bashls", -- bash
-     "ruby_ls", -- ruby
      "jsonls", -- json
-     "cssls", -- css
-     "html", -- html
    }
    return ensure_installed
    ```
 
-2. Customize LSP setup
+2. Customize LSP server
    
-   To customize a LSP server's setup, configure [lua/repo/williamboman/mason-lspconfig-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/7abe4bc3b4eb250dc9bd21f9aaf37b4d4ca4b7c3/lua/repo/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua#L1). Here's an example:
+   To customize a LSP server, configure the file [williamboman/mason-lspconfig-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua). Here's an example:
 
    ```lua
    local lspconfig = require("lspconfig")
-   local setup = require("cfg.lsp.setup")
+   local lsp_setup_helper = require("builtin.utils.lsp_setup_helper")
    local setup_handlers = {
-     -- default setup
+     -- Default setup.
      function(server)
        lspconfig[server].setup({
-         on_attach = setup.on_attach,
+         on_attach = lsp_setup_helper.on_attach,
        })
      end,
-     -- specific setup
-     tsserver = function()
-       lspconfig["tsserver"].setup({
-         on_attach = setup.on_attach,
-       })
-     end,
-     clangd = function()
-       require("clangd_extensions").setup({
-         on_attach = setup.on_attach,
-       })
-     end,
-     ["rust_analyzer"] = function()
-       require("rust-tools").setup({
-         on_attach = setup.on_attach,
-       })
+     -- Custom setup.
+     jsonls = function()
+       lspconfig["jsonls"].setup({
+         settings = {
+           json = {
+             schemas = require("schemastore").json.schemas(),
+             validate = { enable = true },
+           },
+         },
+         on_attach = lsp_setup_helper.on_attach,
+     })
      end,
    }
    return setup_handlers
