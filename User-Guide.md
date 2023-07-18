@@ -142,6 +142,8 @@ Patched-font [Hack Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/relea
 
 # IDE Features
 
+> Note: please checkout [LSP Management](https://github.com/linrongbin16/lin.nvim/wiki/LSP-Management) for detailed lsp servers configuration.
+
 ## Auto-Complete
 
 Supported by [nvim-cmp](https://github.com/hrsh7th/nvim-cmp) and its sources.
