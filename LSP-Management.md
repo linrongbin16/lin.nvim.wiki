@@ -47,7 +47,13 @@ Let `null-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can
 1. Ensure `null-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
 2. Automatically register them as `null-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
 
-There're more UI improvement plugins leave to you to find out.
+### [Neoconf.nvim](https://github.com/folke/neoconf.nvim)
+
+Configure lsp servers like [coc.nvim](https://github.com/neoclide/coc.nvim), also provide project-wise lsp configurations.
+
+The global configuration is [neoconf.json](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/neoconf_sample.json).
+
+> There're more UI improvement plugins leave to you to find out.
 
 ## Configuration
 
@@ -101,11 +107,11 @@ But in case you want more control on lsp server, please check out the following 
 
    > Warning: remember to add `require("builtin.utils.lsp_setup_helper").on_attach` to each setup `on_attach` option, to make sure the [barbecue winbar](https://github.com/utilyre/barbecue.nvim) and [lsp formatter](https://github.com/linrongbin16/lspformatter.nvim) working correctly.
 
-### Null-ls Source (installed via null-ls)
+### Null-ls Source
 
 1. Ensure installed
    
-   To ensure a specific null-ls source installed, configure [lua/repo/jay-babu/mason-null-ls-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/7abe4bc3b4eb250dc9bd21f9aaf37b4d4ca4b7c3/lua/repo/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua#L1). Here's an example:
+   To ensure a null-ls source installed, configure the file [jay-babu/mason-null-ls-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua). Here's an example:
 
    ```lua
    local ensure_installed = {
@@ -113,26 +119,22 @@ But in case you want more control on lsp server, please check out the following 
      "isort",
      "markdownlint", -- markdown lint
      "stylua", -- lua formatter
-     "vint", -- vim lint
+     "prettier", -- js/ts formatter
+     "eslint", -- js/ts lint
    }
    return ensure_installed
    ```
 
-2. Customize setup
+2. Customize null-ls source setup
 
-   To customize a null-ls source's setup, configure [lua/repo/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/7abe4bc3b4eb250dc9bd21f9aaf37b4d4ca4b7c3/lua/repo/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua#L1). Here's an example:
+   To customize a null-ls source setup, configure the file [jay-babu/mason-null-ls-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua). Here's an example:
 
    ```lua
    local null_ls = require("null-ls")
    local setup_handlers = {
-     -- specific setup
+     -- Custom setup.
      stylua = function(source, methods)
-       -- only enable stylua's formatting
        null_ls.register(null_ls.builtins.formatting.stylua)
-     end,
-     markdownlint = function(source, methods)
-       -- only enable markdownlint's diagnostics
-       null_ls.register(null_ls.builtins.diagnostics.markdownlint)
      end,
    }
    return setup_handlers
@@ -140,25 +142,37 @@ But in case you want more control on lsp server, please check out the following 
 
 ### Nvim-lspconfig
 
-To customize lsp server's setup that mason doesn't have, configure [lua/repo/neovim/nvim-lspconfig/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/7e317612e1ea5f62d58d510894264ce173022137/lua/repo/neovim/nvim-lspconfig/setup_handlers_sample.lua#L1). Here's an example:
+For those lsp servers cannot be installed via `mason.nvim`, we have to manually install and setup them in the file [neovim/nvim-lspconfig/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/neovim/nvim-lspconfig/setup_handlers_sample.lua). Here's an example:
 
 ```lua
-local setup = require("cfg.lsp.setup")
+local lsp_setup_helper = require("builtin.utils.lsp_setup_helper")
 local setup_handlers = {
-    ["flow"] = { on_attach = setup.on_attach },
+    ["flow"] = { on_attach = lsp_setup_helper.on_attach },
 }
 return setup_handlers
 ```
 
-> `flow` LSP server is shipped with the `flow` cli, it doesn't exist in mason.
+> The LSP server `flow` is shipped with the `flow` cli, it doesn't exist in mason.
 
 ### Format on Save
 
 There's a conflict issue when multiple lsp servers trying to format code on save, which can damage the text content.
 
-Thus we only allow null-ls sources for code formatting. For example, use null-ls source clang-format to format on save instead of clangd, even clangd can format.
+For example:
 
-Configure [lua/repo/linrongbin16/lspformatter-nvim/config.lua](https://github.com/linrongbin16/lin.nvim/blob/9bf27000e93f1556cacffa55c9307a275c0ef746/lua/repo/linrongbin16/lspformatter-nvim/config.lua#L1) to allow all LSP servers to format code.
+1. When writing lua, use `lua_ls` as language server, `stylua` as code formatter. Both of them support the `textDocument/formatting` protocol, and the format on save is always running asynchronous, thus there's no guarantee which format result is coming first. 
+2. This is the same for `jsonls` (as language server) and `prettier` (as code formatter).
+
+In this case, you can use [neoconf.json](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/neoconf_sample.json#L21) to disable some lsp server formatters:
+
+```jsonc
+{
+    "lspconfig": {
+        "lua_ls.Lua.format.enable": false, // use stylua formatter
+        "jsonls.json.format.enable": false // use prettier formatter
+    }
+}
+```
 
 ## Reference
 
