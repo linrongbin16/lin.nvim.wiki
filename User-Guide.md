@@ -16,21 +16,6 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 # Global Keymaps
 
-## Ctrl/Cmd+? Keys
-
-Ctrl/cmd+? follows the classic editors' behavior under Windows:
-
-- `<C-a>`/`<D-a>` 🄽 🅅 🄸 - Select all.
-- `<C-c>`/`<D-c>` 🄽 🅅 🄸 - Copy to clipboard.
-- `<C-x>`/`<D-x>` 🄽 🅅 🄸 - Cut to clipboard.
-- `<C-v>`/`<D-v>` 🄽 🅅 🄸 - Paste from clipboard.
-- `<C-s>`/`<D-s>` 🄽 🅅 🄸 - Save file.
-- `<C-y>`/`<D-y>` 🄽 🅅 🄸 - Redo.
-- `<C-z>`/`<D-z>` 🄽 🅅 🄸 - Undo.
-- `<C-q>`(new) 🄽 - Block-wise visual select, same as vim's original ctrl+v (mapped to paste).
-
-For macOS, ctrl+? works at the same time.
-
 ## Plugin Keys
 
 - `<Leader>nt` 🄽 - Toggle file explorer by `:Neotree<CR>`.
