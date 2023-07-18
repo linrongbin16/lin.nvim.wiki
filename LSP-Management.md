@@ -99,7 +99,7 @@ But in case you want more control on lsp server, please check out the following 
    return setup_handlers
    ```
 
-   > Remember to add `require("builtin.utils.lsp_setup_helper").on_attach` to each setup `on_attach` option, to make sure the [barbecue winbar](https://github.com/utilyre/barbecue.nvim) and [lsp formatter](https://github.com/linrongbin16/lspformatter.nvim) working correctly.
+   > Warning: remember to add `require("builtin.utils.lsp_setup_helper").on_attach` to each setup `on_attach` option, to make sure the [barbecue winbar](https://github.com/utilyre/barbecue.nvim) and [lsp formatter](https://github.com/linrongbin16/lspformatter.nvim) working correctly.
 
 ### Null-ls Source (installed via null-ls)
 
