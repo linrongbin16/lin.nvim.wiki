@@ -61,36 +61,42 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
 Here're some most useful keys:
 
-1. Operation
+1. Edit
 
-   - `a` (default) 🄽 - Create a file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory. You can also use `A` (default) to create a directory without slash.
-   - `d` (default) 🄽 - Moving to trash can. You can also use `D` to delete, e.g. `rm`.
+   - `l` (new) 🄽 - Open file/directory.
+   - `h` (new) 🄽 - Close directory.
+   - `<C-t>` (old) => `<C-w>t` (new) 🄽 - Open file in new tab.
+   - `<C-v>` (old) => `<C-w>v` (new) 🄽 - Open file in vsplit.
+   - `<C-x>` (old) => `<C-w>s` (new) 🄽 - Open file in split.
+
+2. Operation
+
+   - `a` (default) 🄽 - Create file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory.
+   - `d` (default) 🄽 - Moving to trash bin. You can also use `D` to delete (`rm`).
    - `c` (default) 🄽 - Copy.
    - `x` (default) 🄽 - Cut.
    - `p` (default) 🄽 - Paste from previously `c`/`x`.
-   - `r`/`m` (default) 🄽 - Rename/move a file/directory.
+   - `r` (default) 🄽 - Rename/move file/directory.
    - `R` (default) 🄽 - Refresh.
-   - `P` (old) => `<C-l>` (new) 🄽 - Toggle preview.
+   - `<C-l>` (new) 🄽 - Toggle preview. You can also use the default `<Tab>`.
 
-2. Edit
+3. Bulk/batch
+  
+   - `m` (default) 🄽 - Toggle mark, e.g. add/remove from the the bulk list.
+   - `bd` (default) 🄽 - Bulk delete marked files/directories.
+   - `bmv` (default) 🄽 - Bulk move marked files/directories.
 
-   - `C`/`<space>` (old) => `h` (new) 🄽 - Collapse current directory.
-   - `w` (old) => `l` (new) 🄽 - Expand directory or open file. You can also use `o`/`Enter` (default) to open file.
-   - `z` (old) => `E`/`W` (new) 🄽 - Expand/Close all directories.
-   - `S` (old) => `<C-w>s` (new) 🄽 - Open file in split.
-   - `s` (old) => `<C-w>v` (new) 🄽 - Open file in vsplit.
-   - `t` (old) => `<C-w>t` (new) 🄽 - Open file in new tab.
+4. Other
 
-3. Other
-
-   - `/` (old) => `f` (changed) 🄽 - Filter files.
-   - `<C-x>` (old) => `<C-f>` (new) 🄽 - Clear files filter. `#` (default) is removed.
-   - `e` (old) => `<Leader>.`/`<Leader>,` (new) 🄽 - Resize explorer width bigger/smaller.
-   - `]c`/`[c` (new) 🄽 - Go to next(👇)/previous(👆) git item.
+   - `.` (new) 🄽 - Cd to directory. You can also use the default `<C-]>`.
+   - `<BS>` (new) 🄽 - Go to upper directory. You can also use the default `-`.
+   - `<Leader>.`/`<Leader>,` (new) 🄽 - Resize explorer width bigger/smaller.
+   - `]d`/`[d` (new) 🄽 - Go to next(👇)/previous(👆) diagnostic item. You can also use the default `]e`/`[e`.
+   - `]c`/`[c` (default) 🄽 - Go to next(👇)/previous(👆) git item.
    - `q` (default) 🄽 - Quit.
-   - `?` (default) 🄽 - Toggle help.
+   - `g?` (default) 🄽 - Help.
 
-For full key mappings, please refer to neo-tree's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
+For full key mappings, please refer to nvim-tree's [config.lua](https://github.com/linrongbin16/lin.nvim/blob/456b238936d71725032b732f43f712bc7c2bfe2f/lua/configs/nvim-tree/nvim-tree-lua/config.lua#L8) and it's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
 
 ## Tabline/Buffers
 
