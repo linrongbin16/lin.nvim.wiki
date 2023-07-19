@@ -18,7 +18,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 ## Plugin Keys
 
-- `<Leader>nt` 🄽 - Toggle file explorer by `:Neotree<CR>`.
+- `<Leader>nt` 🄽 - Toggle file explorer by `:NvimTreeFindFileToggle<CR>`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `:UndotreeToggle<CR>`.
 - `<Leader>vs` 🄽 - Toggle structure/symbols outlines by `:Vista!!<CR>`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `:ClangdSwitchSourceHeader<CR>` (only enabled when clangd attached).
@@ -58,7 +58,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 ## File Explorer
 
-Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
+Supported by [nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua).
 Here're some most useful keys:
 
 1. Edit
