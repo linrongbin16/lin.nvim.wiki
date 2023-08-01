@@ -18,7 +18,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 ## Plugin Keys
 
-- `<Leader>nt` 🄽 - Toggle file explorer by `NvimTreeFindFileToggle`.
+- `<Leader>nt` 🄽 - Toggle file explorer by `Neotree`.
 - `<Leader>ud` 🄽 - Toggle undo-tree by `UndotreeToggle`.
 - `<Leader>vs` 🄽 - Toggle structure/symbols outlines by `Vista!!`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `ClangdSwitchSourceHeader` (only enabled when clangd attached).
@@ -59,7 +59,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 
 ## File Explorer
 
-Supported by [nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua).
+Supported by [neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim).
 Here're some most useful keys:
 
 1. Edit
@@ -72,32 +72,25 @@ Here're some most useful keys:
 
 2. Operation
 
-   - `a` (default) 🄽 - Create file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory.
+   - `a` (default) 🄽 - Create file/directory, add trailing slash `/` (or backslash `\\` on Windows) to create a directory. You can also use `A` to create a directory.
    - `d` (default) 🄽 - Moving to trash bin. You can also use `D` to delete (`rm`).
    - `c` (default) 🄽 - Copy.
    - `x` (default) 🄽 - Cut.
    - `p` (default) 🄽 - Paste from previously `c`/`x`.
-   - `r` (default) 🄽 - Rename/move file/directory.
+   - `r`/`m` (default) 🄽 - Rename/move file/directory.
    - `R` (default) 🄽 - Refresh.
-   - `<C-l>` (new) 🄽 - Toggle preview. You can also use the default `<Tab>`.
+   - `P` (old) => `<C-l>` (new) 🄽 - Toggle preview.
 
-3. Bulk/batch
-  
-   - `m` (default) 🄽 - Toggle mark, e.g. add/remove from the the bulk list.
-   - `bd` (default) 🄽 - Bulk delete marked files/directories.
-   - `bmv` (default) 🄽 - Bulk move marked files/directories.
+3. Other
 
-4. Other
-
-   - `.` (new) 🄽 - Cd to directory. You can also use the default `<C-]>`.
-   - `<BS>` (new) 🄽 - Go to upper directory. You can also use the default `-`.
+   - `.` (new) 🄽 - Set to current root directory.
+   - `<BS>` (new) 🄽 - Go to upper directory.
    - `<Leader>.`/`<Leader>,` (new) 🄽 - Resize explorer width bigger/smaller.
-   - `]d`/`[d` (new) 🄽 - Go to next(👇)/previous(👆) diagnostic item. You can also use the default `]e`/`[e`.
-   - `]c`/`[c` (default) 🄽 - Go to next(👇)/previous(👆) git item.
+   - `]c`/`[c` (default) 🄽 - Go to next(👇)/previous(👆) git item. You can also use the default `]g`/`[g`.
    - `q` (default) 🄽 - Quit.
-   - `g?` (default) 🄽 - Help.
+   - `?` (default) 🄽 - Help.
 
-For full key mappings, please refer to nvim-tree's [config.lua](https://github.com/linrongbin16/lin.nvim/blob/456b238936d71725032b732f43f712bc7c2bfe2f/lua/configs/nvim-tree/nvim-tree-lua/config.lua#L8) and it's [default-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/v2.x/lua/neo-tree/defaults.lua).
+For full key mappings, please refer to neo-tree's document: [neo-tree-mappings](https://github.com/nvim-neo-tree/neo-tree.nvim/blob/main/doc/neo-tree.txt).
 
 ## Tabline/Buffers
 
