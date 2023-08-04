@@ -266,14 +266,7 @@ Here're some most useful keys:
 
 ## Cursor Motion
 
-There're two cursor motion modes supported by [leap.nvim](https://github.com/ggandor/leap.nvim) and [hop.nvim](https://github.com/phaazon/hop.nvim).
-
-For leap, key mappings are defined via the default configs, here're some most useful keys:
-
-- `s`/`S` 🄽 - Jump forward(👇)/backward(👆).
-- `x`/`X` 🅇 - Jump forward(👇)/backward(👆).
-
-For hop, key mappings are defined according to its predecessor [vim-easymotion](https://github.com/easymotion/vim-easymotion):
+Supported by [hop.nvim](https://github.com/phaazon/hop.nvim), key mappings are defined according to its predecessor [vim-easymotion](https://github.com/easymotion/vim-easymotion):
 
 - `<Leader>f{char}` 🄽 🅇 - Move forward(👇) by a single `{char}`.
 - `<Leader>F{char}` 🄽 🅇 - Move backward(👆) by a single `{char}`.
@@ -284,6 +277,15 @@ And improved `jk` like line-wise movements:
 
 - `<Leader>j` 🄽 🅇 - Move down(👇) by lines.
 - `<Leader>k` 🄽 🅇 - Move up(👆) by lines.
+
+## Url Navigation and Browser
+
+Supported by [urlview.nvim](https://github.com/axieax/urlview.nvim).
+
+- `<Leader>ub` 🄽 - Browse urls on current buffer.
+- `<Leader>ul` 🄽 - Browse plugin urls installed via lazy.nvim.
+- `gx` 🄽 - Open url under cursor, with default browser.
+- `]u`/`[u` 🄽 - Navigate to next(👉)/previous(👈) url.
 
 ## Easier Comment
 
@@ -297,7 +299,7 @@ Better repeat(.) operation, supported by [vim-repeat](https://github.com/tpope/v
 
 Supported by [nvim-surround](https://github.com/kylechui/nvim-surround).
 
-## Easier Matching (by brackets/parentheses/HTML tags)
+## Easier Matching (brackets/parentheses/html-tags)
 
 Supported by [vim-matchup](https://github.com/andymass/vim-matchup).
 
