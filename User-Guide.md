@@ -197,55 +197,36 @@ Code format runs on file save asynchronous by default. To forcibly trigger code 
 
 # Search
 
-Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.vim](https://github.com/linrongbin16/fzfx.vim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim/wiki/Features#global-search-on-both-files-and-text)).
+Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.nvim](https://github.com/linrongbin16/fzfx.nvim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim/wiki/Features#global-search-on-both-files-and-text)).
 
 Here're some most useful keys:
 
-- `<C-l>` 🄽 - Toggle preview.
-- `<C-t>` 🄽 - Open in new tab.
-- `<C-s>` 🄽 - Open in split.
-- `<C-v>` 🄽 - Open in vsplit.
+- `<A-p>` 🄽 - Toggle preview.
 
 ## Live Grep
 
-- `<Space>l` 🄽 🅇 - Live grep, respect ignored and hidden files. You can also search visual selected.
+- `<Space>l` 🄽 🅇 - Live grep, also support visual mode selected.
 
    > Add `--` flag to append additional options to `rg`, for example: `lin -- --iglob *.lua` to search on only lua files.
 
-- `<Space>ul` 🄽 🅇 - Unrestricted (`--no-ignore --hidden`) live grep. You can also search visual selected.
-- `<Space>wl` 🄽 - Live grep by cursor word, respect ignored and hidden files.
-- `<Space>uwl` 🄽 - Unrestricted (`--no-ignore --hidden`) live grep by cursor word.
-- `<Space>rl` 🄽 - Resume last live grep, include all above variants.
+- `<Space>wl` 🄽 - Live grep by cursor word.
+- `<Space>pl` 🄽 - Live grep by yank text.
 
 ## Find Files
 
-- `<Space>f` 🄽 - Search files, respect ignored and hidden files. You can also search visual selected.
-- `<Space>uf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files. You can also search visual selected.
-- `<Space>wf` 🄽 - Search files by cursor word, respect ignored and hidden files.
-- `<Space>uwf` 🄽 - Unrestricted (`--no-ignore --hidden`) search files by cursor word.
-- `<Space>rf` 🄽 - Resume last file searching, include all above variants.
+- `<Space>f` 🄽 🅇 - Search files, also support visual mode selected.
+- `<Space>wf` 🄽 - Search files by cursor word.
+- `<Space>pf` 🄽 - Search files by yank text.
 
 ## Buffers
 
-- `<Space>b` 🄽 - Search buffers.
+- `<Space>bf` 🄽 - Search buffers.
 
 ## Git
 
 - `<Space>gf` 🄽 - Search git files.
 - `<Space>gc` 🄽 - Search git commits.
-- `<Space>gbc` 🄽 - Search git commits on current buffer.
-- `<Space>gbr` 🄽 - Search git branches.
-- `<Space>gs` 🄽 - Search git status.
-
-## Vim
-
-- `<Space>yh` 🄽 - Search yank ring history.
-- `<Space>cm` 🄽 - Search vim commands.
-- `<Space>tg` 🄽 - Search vim tags.
-- `<Space>ch` 🄽 - Search vim commnd history.
-- `<Space>sh` 🄽 - Search vim search history.
-- `<Space>mk` 🄽 - Search vim marks.
-- `<Space>km` 🄽 - Search vim key mappings.
+- `<Space>br` 🄽 - Search git branches.
 
 # Editing Improvements
 
