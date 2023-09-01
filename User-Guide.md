@@ -197,7 +197,7 @@ Code format runs on file save asynchronous by default. To forcibly trigger code 
 
 # Search
 
-Supported by [fzf.vim](https://github.com/junegunn/fzf.vim) and [fzfx.nvim](https://github.com/linrongbin16/fzfx.nvim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim/wiki/Features#global-search-on-both-files-and-text)).
+Supported by [fzfx.nvim](https://github.com/linrongbin16/fzfx.nvim) (please check out [Features - Global search (on both files and text)](https://github.com/linrongbin16/lin.nvim/wiki/Features#global-search-on-both-files-and-text)).
 
 Here're some most useful keys:
 
