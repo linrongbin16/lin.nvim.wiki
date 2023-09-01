@@ -201,7 +201,8 @@ Supported by [fzfx.nvim](https://github.com/linrongbin16/fzfx.nvim) (please chec
 
 Here're some most useful keys:
 
-- `<A-p>` 🄽 - Toggle preview.
+- `<A-p>` 🄸 - Toggle preview.
+- `<C-f>`/`<C-b>` 🄸 - Preview half page down(👇)/up(👆).
 
 ## Live Grep
 
