@@ -34,11 +34,13 @@ Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, n
 1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
 2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
 
-### [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim)
+### [none-ls.nvim](https://github.com/nvimtools/none-ls.nvim) (null-ls.nvim reloaded)
 
 Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
 
-Sometimes just a lsp server is not enough, for example `pyright` doesn't provide formatters, while `black` and `isort` cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus format code through language protocols. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
+> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
+
+Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus format code through language protocols. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
 
 ### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
 
@@ -105,8 +107,6 @@ But in case you want more control on lsp server, please check out the following 
    return setup_handlers
    ```
 
-   > Warning: remember to add `require("builtin.utils.lsp_setup_helper").on_attach` to each setup `on_attach` option, to make sure the [barbecue winbar](https://github.com/utilyre/barbecue.nvim) and [lsp formatter](https://github.com/linrongbin16/lspformatter.nvim) working correctly.
-
 ### Null-ls Source
 
 1. Ensure installed
@@ -115,11 +115,8 @@ But in case you want more control on lsp server, please check out the following 
 
    ```lua
    local ensure_installed = {
-     "black", -- python formatter
-     "isort",
-     "markdownlint", -- markdown lint
-     "stylua", -- lua formatter
-     "prettier", -- js/ts formatter
+     "markdownlint", -- markdown
+     "luacheck", -- lua
      "eslint", -- js/ts lint
    }
    return ensure_installed
@@ -156,22 +153,34 @@ return setup_handlers
 
 ### Format on Save
 
-There's a conflict issue when multiple lsp servers trying to format code on save, which can damage the text content.
+To configure the formatter [conform.nvim](https://github.com/stevearc/conform.nvim), configure the file [stevearc/conform-nvim/formatters_by_ft.lua](https://github.com/linrongbin16/lin.nvim/blob/3b567314f85f56c3397fcdba382ec53a5bfae953/lua/configs/stevearc/conform-nvim/formatters_by_ft_sample.lua).
 
-For example:
+Here's an example:
 
-1. When writing lua, use `lua_ls` as language server, `stylua` as code formatter. Both of them support the `textDocument/formatting` protocol, and the format on save is always running asynchronous, thus there's no guarantee which format result is coming first. 
-2. This is the same for `jsonls` (as language server) and `prettier` (as code formatter).
+```lua
+local prettier = { "prettierd", "prettier" }
 
-In this case, you can use [neoconf.json](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/neoconf_sample.json#L21) to disable some lsp server formatters:
-
-```jsonc
-{
-    "lspconfig": {
-        "lua_ls.Lua.format.enable": false, // use stylua formatter
-        "jsonls.json.format.enable": false // use prettier formatter
-    }
+local formatters_by_ft = {
+    bash = { "shfmt" },
+    c = { "clang_format" },
+    css = { prettier },
+    cpp = { "clang_format" },
+    cmake = { "cmake_format" },
+    html = { prettier },
+    javascript = { "biome", prettier },
+    javascriptreact = { "biome", prettier },
+    json = { "biome", prettier },
+    lua = { "stylua" },
+    markdown = { prettier },
+    python = { "ruff", { "isort", "black" } },
+    sh = { "shfmt" },
+    typescript = { "biome", prettier },
+    typescriptreact = { "biome", prettier },
+    xhtml = { prettier },
+    xml = { prettier },
 }
+
+return formatters_by_ft
 ```
 
 ## Reference
