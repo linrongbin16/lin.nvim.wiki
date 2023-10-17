@@ -23,7 +23,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `ClangdSwitchSourceHeader` (only enabled when clangd attached).
 - `<Leader>lg` 🄽 - Open lazygit by `Lazygit`.
 - `<Leader>mp` 🄽 - Open markdown preview by `MarkdownPreview`.
-- `<Leader>tb` 🄽 - Toggle diagnostics (trouble) list by `TroubleToggle`.
+- `<Leader>tb` 🄽 - Toggle diagnostics (quickfix) list by `TroubleToggle`.
 - `<Leader>ms` 🄽 - Open lsp server manager by `Mason`.
 - `<Leader>lz` 🄽 - Open plugin manager by `Lazy`.
 - `<Leader>wk` 🄽 - Open key binding cheat sheet by `:WhichKey` (normal mode), `:WhichKey '' v` (visual mode), `:WhichKey '' i` (insert mode).
