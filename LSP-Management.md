@@ -84,11 +84,6 @@ But in case you want more control on lsp server, please check out the following 
    ```lua
    local lspconfig = require("lspconfig")
    local setup_handlers = {
-     -- Default setup.
-     function(server)
-       lspconfig[server].setup()
-     end,
-     -- Custom setup.
      jsonls = function()
        lspconfig["jsonls"].setup({
          settings = {
