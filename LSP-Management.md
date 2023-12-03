@@ -59,7 +59,7 @@ The global configuration is [neoconf.json](https://github.com/linrongbin16/lin.n
 
 ## Configuration
 
-Usually all you need to install a lsp server is simply by one-line command `:Mason` (or `:LspInstall`/`:NullLsInstall`), and that's all!
+Usually all you need to install a lsp server is simply by one-line command `:Mason`, and that's all.
 
 But in case you want more control on lsp server, please check out the following sections.
 
@@ -83,13 +83,10 @@ But in case you want more control on lsp server, please check out the following 
 
    ```lua
    local lspconfig = require("lspconfig")
-   local lsp_setup_helper = require("builtin.utils.lsp_setup_helper")
    local setup_handlers = {
      -- Default setup.
      function(server)
-       lspconfig[server].setup({
-         on_attach = lsp_setup_helper.on_attach,
-       })
+       lspconfig[server].setup()
      end,
      -- Custom setup.
      jsonls = function()
@@ -100,7 +97,6 @@ But in case you want more control on lsp server, please check out the following 
              validate = { enable = true },
            },
          },
-         on_attach = lsp_setup_helper.on_attach,
      })
      end,
    }
@@ -142,9 +138,8 @@ But in case you want more control on lsp server, please check out the following 
 For those lsp servers cannot be installed via `mason.nvim`, we have to manually install and setup them in the file [neovim/nvim-lspconfig/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/neovim/nvim-lspconfig/setup_handlers_sample.lua). Here's an example:
 
 ```lua
-local lsp_setup_helper = require("builtin.utils.lsp_setup_helper")
 local setup_handlers = {
-    ["flow"] = { on_attach = lsp_setup_helper.on_attach },
+    ["flow"] = {},
 }
 return setup_handlers
 ```
