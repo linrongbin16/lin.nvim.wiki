@@ -38,9 +38,9 @@ Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, n
 
 Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
 
-> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
+> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter instead of null-ls, because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
 
-Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus format code through language protocols. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
+Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus lint code through lsp methods. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
 
 ### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
 
