@@ -19,7 +19,7 @@ Meta-key (_M_), alt-key (_A_) on Windows/Linux, and command-key (_D_) on macOS a
 ## Plugin Keys
 
 - `<Leader>nt` 🄽 - Toggle file explorer by `Neotree`.
-- `<Leader>vs` 🄽 - Toggle structure/symbols outlines by `Vista!!`.
+- `<Leader>ar` 🄽 - Toggle structure/symbols outlines by `AerialToggle!!`.
 - `<Leader>sw` 🄽 - Switch between C/C++ header and source by `ClangdSwitchSourceHeader` (only enabled when clangd attached).
 - `<Leader>lg` 🄽 - Open lazygit by `Lazygit`.
 - `<Leader>mp` 🄽 - Open markdown preview by `MarkdownPreview`.
