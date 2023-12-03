@@ -227,7 +227,7 @@ Here're some most useful keys:
 
 - `<Space>gf` 🄽 - Search git files.
 - `<Space>gc` 🄽 - Search git commits.
-- `<Space>br` 🄽 - Search git branches.
+- `<Space>gb` 🄽 - Search git branches.
 
 # Editing Improvements
 
