@@ -5,7 +5,7 @@ The `install.sh` (`install.ps1`) installs third-party dependencies with package 
 For now the support platforms are:
 
 - Windows: use [scoop](https://scoop.sh/) as package manager.
-- MacOS: use [brew](https://brew.sh/) as package manager, please install [Xcode](https://developer.apple.com/xcode/) as pre-requirements.
+- MacOS: use [homebrew](https://brew.sh/) as package manager, please install [Xcode](https://developer.apple.com/xcode/) as pre-requirements.
 - Debian/Ubuntu based Linux: use `apt` as package manager. Note: Windows WSL2 will also be detected as Ubuntu.
 - Fedora/Centos based Linux: use `dnf` as package manager.
 - ArchLinux based Linux: use `pacman` as package manager.
