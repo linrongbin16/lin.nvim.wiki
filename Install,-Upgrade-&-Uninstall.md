@@ -17,7 +17,7 @@ For now the support platforms are:
 - [Neovim](https://github.com/neovim/neovim/wiki/Installing-Neovim).
 - Programming languages:
   - C/C++ toolchain: [clang](https://clang.llvm.org/)/[gcc](https://gcc.gnu.org/), [make](https://www.gnu.org/software/make/), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/), [autoconf](https://www.gnu.org/software/autoconf/), [automake](https://www.gnu.org/software/automake/) and [cmake](https://cmake.org/).
-  - [Rust](https://www.rust-lang.org/) and modern commands: [rg](https://github.com/BurntSushi/ripgrep), [fd](https://github.com/sharkdp/fd), [bat](https://github.com/sharkdp/bat).
+  - [Rust](https://www.rust-lang.org/) and modern commands: [rg](https://github.com/BurntSushi/ripgrep), [fd](https://github.com/sharkdp/fd), [bat](https://github.com/sharkdp/bat), [eza](https://github.com/eza-community/eza).
   - [Python3](https://www.python.org/) (python2 is not supported) and pip packages: [pynvim](https://github.com/neovim/pynvim).
   - [Node.js](https://nodejs.org/) and npm packages: [neovim](https://github.com/neovim/node-client) and [trash-cli](https://github.com/sindresorhus/trash).
 - Download tools: [curl](https://curl.se/), [wget](https://www.gnu.org/software/wget/).
