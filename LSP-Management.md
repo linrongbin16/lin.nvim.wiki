@@ -38,16 +38,16 @@ Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, n
 
 Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
 
-> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter instead of null-ls, because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
+> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter instead of none-ls, because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
 
 Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus lint code through lsp methods. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
 
 ### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
 
-Let `null-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can:
+Let `none-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can:
 
-1. Ensure `null-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
-2. Automatically register them as `null-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
+1. Ensure `none-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
+2. Automatically register them as `none-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
 
 ### [Neoconf.nvim](https://github.com/folke/neoconf.nvim)
 
