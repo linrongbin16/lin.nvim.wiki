@@ -6,7 +6,6 @@ But with the help of [nvim-cmp](https://github.com/hrsh7th/nvim-cmp), [mason.nvi
 
 To bring lsp based auto-complete to user, quite a few plugins are assembled:
 
-
 ### [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
 Infrastructure for neovim lsp configurations, pre-requirement for all other lsp plugins.
@@ -21,32 +20,26 @@ Auto-complete engine, it collects complete sources from other extensions, then p
 - [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): collect from vim command-line.
 - [LuaSnip](https://github.com/L3MON4D3/LuaSnip) and [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip): collect from snippet.
 
-### [mason.nvim](https://github.com/williamboman/mason.nvim)
+### [mason.nvim](https://github.com/williamboman/mason.nvim)/[mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)
 
-Lsp server management: install, remove and update. Usually you need to manually maintain lsp servers for programming language (`clangd`, `pyright`, `jsonls`, etc).
+`mason` helps manage all the lsp servers: install, remove and update. Usually you need to manually maintain lsp servers for programming language (`clangd`, `pyright`, `jsonls`, etc), but with this plugin, now you can just type `:Mason` to finish all these things.
 
-But with this plugin, now you can just type `:Mason` to finish all these things.
-
-### [mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)
-
-Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, now you can:
+`mason-lspconfig` fills the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, now you can:
 
 1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
 2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
 
-### [none-ls.nvim](https://github.com/nvimtools/none-ls.nvim) (null-ls.nvim reloaded)
+### [none-ls.nvim](https://github.com/nvimtools/none-ls.nvim)(null-ls.nvim reloaded)/[mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
 
-Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
+`none-ls` (null-ls) provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
 
-> [!NOTE]
+> [!IMPORTANT]
 >
 > In this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter instead of none-ls, because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
 
 Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus lint code through lsp methods. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
 
-### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
-
-Let `none-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can:
+`mason-null-ls` can let `none-ls.nvim` use packages from `mason.nvim`, with this plugin you can:
 
 1. Ensure `none-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
 2. Automatically register them as `none-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
@@ -100,11 +93,11 @@ But in case you want more control on lsp server, please check out the following 
    return setup_handlers
    ```
 
-### Null-ls Source
+### None-ls Source
 
 1. Ensure installed
    
-   To ensure a null-ls source installed, configure the file [jay-babu/mason-null-ls-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua). Here's an example:
+   To ensure a none-ls source installed, configure the file [jay-babu/mason-null-ls-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua). Here's an example:
 
    ```lua
    local ensure_installed = {
@@ -115,9 +108,9 @@ But in case you want more control on lsp server, please check out the following 
    return ensure_installed
    ```
 
-2. Customize null-ls source setup
+2. Customize none-ls source setup
 
-   To customize a null-ls source setup, configure the file [jay-babu/mason-null-ls-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua). Here's an example:
+   To customize a none-ls source setup, configure the file [jay-babu/mason-null-ls-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua). Here's an example:
 
    ```lua
    local null_ls = require("null-ls")
