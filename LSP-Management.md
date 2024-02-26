@@ -1,10 +1,11 @@
 Unlike [coc.nvim](https://github.com/neoclide/coc.nvim), there's no such all-in-one framework in Neovim's world.
 
-But with the help of [nvim-cmp](https://github.com/hrsh7th/nvim-cmp), [mason.nvim](https://github.com/williamboman/mason.nvim), [nvim-lint](https://github.com/mfussenegger/nvim-lint), [conform.nvim](https://github.com/stevearc/conform.nvim), [neoconf.nvim](https://github.com/folke/neoconf.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
+But with the help of [nvim-cmp](https://github.com/hrsh7th/nvim-cmp), [mason.nvim](https://github.com/williamboman/mason.nvim), [null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim), [neoconf.nvim](https://github.com/folke/neoconf.nvim) and several other plugins, managing lsp servers is just a piece of cake now.
 
 ## Plugins List
 
 To bring lsp based auto-complete to user, quite a few plugins are assembled:
+
 
 ### [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 
@@ -33,11 +34,20 @@ Fill the gap between `mason.nvim` and `nvim-lspconfig.nvim`. With this plugin, n
 1. Ensure some lsp servers installed (please checkout [williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/ensure_installed_sample.lua)).
 2. Avoid duplicated default setup handlers, e.g. `require('lspconfig')[server_name].setup()` (please checkout [williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/williamboman/mason-lspconfig-nvim/setup_handlers_sample.lua)).
 
-### [nvim-lint](https://github.com/mfussenegger/nvim-lint)/[conform.nvim](https://github.com/stevearc/conform.nvim)
+### [none-ls.nvim](https://github.com/nvimtools/none-ls.nvim) (null-ls.nvim reloaded)
 
-Provide extra linter/diagnostics/code formatters.
+Provide extra formatter/linter/code actions/diagnostics by injecting lsp server, with its sources.
+
+> Note: in this nvim configuration, we're using [conform.nvim](https://github.com/stevearc/conform.nvim) as formatter instead of null-ls, because it's much more performant and can correctly handle the confliction when multiple lsp servers trying to format the same buffer.
 
 Sometimes just a lsp server is not enough, for example usually I use `luacheck` as an extra static lua syntax checker on a lua project, while it cannot be registered as a lsp server. In this case, we can register them as null-ls sources, thus lint code through lsp methods. Others such as `pylint`, `eslint`, `prettier`, `grammarly` are the same.
+
+### [mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)
+
+Let `null-ls.nvim` use packages from `mason.nvim`, With this plugin, now you can:
+
+1. Ensure `null-ls.nvim` sources installed via `mason.nvim` (please checkout [jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua)).
+2. Automatically register them as `null-ls.nvim` sources (please checkout [jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua)).
 
 ### [Neoconf.nvim](https://github.com/folke/neoconf.nvim)
 
@@ -88,6 +98,36 @@ But in case you want more control on lsp server, please check out the following 
    return setup_handlers
    ```
 
+### Null-ls Source
+
+1. Ensure installed
+   
+   To ensure a null-ls source installed, configure the file [jay-babu/mason-null-ls-nvim/ensure_installed.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/ensure_installed_sample.lua). Here's an example:
+
+   ```lua
+   local ensure_installed = {
+     "markdownlint", -- markdown
+     "luacheck", -- lua
+     "eslint", -- js/ts lint
+   }
+   return ensure_installed
+   ```
+
+2. Customize null-ls source setup
+
+   To customize a null-ls source setup, configure the file [jay-babu/mason-null-ls-nvim/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/jay-babu/mason-null-ls-nvim/setup_handlers_sample.lua). Here's an example:
+
+   ```lua
+   local null_ls = require("null-ls")
+   local setup_handlers = {
+     -- Custom setup.
+     stylua = function(source, methods)
+       null_ls.register(null_ls.builtins.formatting.stylua)
+     end,
+   }
+   return setup_handlers
+   ```
+
 ### Nvim-lspconfig
 
 For those lsp servers cannot be installed via `mason.nvim`, we have to manually install and setup them in the file [neovim/nvim-lspconfig/setup_handlers.lua](https://github.com/linrongbin16/lin.nvim/blob/744e4c7fd9e0c55630a4881279eefe671bfcee43/lua/configs/neovim/nvim-lspconfig/setup_handlers_sample.lua). Here's an example:
@@ -101,31 +141,9 @@ return setup_handlers
 
 > The LSP server `flow` is shipped with the `flow` cli, it doesn't exist in mason.
 
-### Lint
-
-To configure linter [nvim-lint](https://github.com/mfussenegger/nvim-lint), configure the file [mfussenegger/nvim-lint/linters_by_ft.lua](https://github.com/linrongbin16/lin.nvim/blob/8289a4fb78f82a446564586635945b49175f72c0/lua/configs/mfussenegger/nvim-lint/linters_by_ft_sample.lua).
-
-Here's an example:
-
-```lua
--- Configure linters by filetypes.
-
-local linters_by_ft = {
-    lua = { "selene", "luacheck" },
-    markdown = { "markdownlint" },
-    python = { "ruff", "mypy", "pylint" },
-    javascript = { "biome", "eslint_d", "eslint" },
-    javascriptreact = { "biome", "eslint_d", "eslint" },
-    typescript = { "biome", "eslint_d", "eslint" },
-    typescriptreact = { "biome", "eslint_d", "eslint" },
-}
-
-return linters_by_ft
-```
-
 ### Format on Save
 
-To configure code formatter [conform.nvim](https://github.com/stevearc/conform.nvim), configure the file [stevearc/conform-nvim/formatters_by_ft.lua](https://github.com/linrongbin16/lin.nvim/blob/3b567314f85f56c3397fcdba382ec53a5bfae953/lua/configs/stevearc/conform-nvim/formatters_by_ft_sample.lua).
+To configure the formatter [conform.nvim](https://github.com/stevearc/conform.nvim), configure the file [stevearc/conform-nvim/formatters_by_ft.lua](https://github.com/linrongbin16/lin.nvim/blob/3b567314f85f56c3397fcdba382ec53a5bfae953/lua/configs/stevearc/conform-nvim/formatters_by_ft_sample.lua).
 
 Here's an example:
 
@@ -161,3 +179,4 @@ return formatters_by_ft
 - [nvim-lspconfig - recommended specific language plugins](https://github.com/neovim/nvim-lspconfig/wiki/Language-specific-plugins) for enhancements for specific languages.
 - [mason.nvim - Mason Package Index](https://github.com/williamboman/mason.nvim/blob/main/PACKAGES.md) for full LSP servers list.
 - [mason-lspconfig.nvim - Available LSP servers](https://github.com/williamboman/mason-lspconfig.nvim#available-lsp-servers) for available mason LSP servers list.
+- [null-ls - BUILTINS](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md) for all null-ls builtin configs.
