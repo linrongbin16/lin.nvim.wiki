@@ -259,15 +259,6 @@ And improved `jk` like line-wise movements:
 - `<Leader>j` 🄽 🅇 - Move down(👇) by lines.
 - `<Leader>k` 🄽 🅇 - Move up(👆) by lines.
 
-## Url Navigation and Browser
-
-Supported by [urlview.nvim](https://github.com/axieax/urlview.nvim).
-
-- `<Leader>ub` 🄽 - Browse urls on current buffer.
-- `<Leader>ul` 🄽 - Browse plugin urls installed via lazy.nvim.
-- `gx` 🄽 - Open url under cursor, with default browser.
-- `]u`/`[u` 🄽 - Navigate to next(👉)/previous(👈) url.
-
 ## Easier Comment
 
 Supported by [Comment.nvim](https://github.com/numToStr/Comment.nvim).
