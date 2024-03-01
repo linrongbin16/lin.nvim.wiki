@@ -27,18 +27,22 @@ For now the support platforms are:
 
 # MacOS/Linux
 
+> [!NOTE]
+>
+> For macOS please install [Xcode](https://developer.apple.com/xcode/) and [homebrew](https://brew.sh/) as pre-requirements.
+
 ```bash
 git clone https://github.com/linrongbin16/lin.nvim ~/.nvim && cd ~/.nvim && ./install
 ```
 
 And that's all of it.
 
-> Note: for macOS please install [Xcode](https://developer.apple.com/xcode/) and [homebrew](https://brew.sh/) as pre-requirements.
-
 
 # Windows
 
-> Please choose x86_64 for all below dependencies.
+> [!NOTE]
+>
+> Please choose x86_64 (e.g. 64 bit) for all below dependencies.
 
 1. Enable [Windows developer mode](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development#activate-developer-mode) for Windows.
 
