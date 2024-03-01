@@ -85,7 +85,7 @@ And that's all of it.
 
      ```bash
      rm -rf ~/.nvim/lazy && rm -rf ~/.nvim/mason
-     cd ~/.nvim && git pull origin main && ./install.sh
+     cd ~/.nvim && git pull origin main && ./install
      ```
 
    - For Windows
@@ -108,5 +108,5 @@ And that's all of it.
 Remove below directories:
 
 - `~/.nvim` (`$env:USERPROFILE\.nvim` on Windows).
-- `~/.config/nvim` (`$env:LOCALAPPDATA\nvim` on Windows), or check `:lua print(vim.fn.stdpath('config'))` in Neovim.
-- `~/.local/share/nvim` (`$env:LOCALAPPDATA\nvim-data` on Windows), or check `:lua print(vim.fn.stdpath('data'))` in Neovim.
+- `~/.config/nvim` (`$env:LOCALAPPDATA\nvim` on Windows, or check the output of `:lua print(vim.fn.stdpath('config'))` in Neovim).
+- `~/.local/share/nvim` (`$env:LOCALAPPDATA\nvim-data` on Windows, or check the output of `:lua print(vim.fn.stdpath('data'))` in Neovim).
