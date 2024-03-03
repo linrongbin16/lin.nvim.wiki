@@ -35,6 +35,7 @@ Try to support the most popular OS in the last 2 years (e.g. latest ubuntu-lts).
 - `ctrl-a`: Select all.
 - `ctrl-c`: Copy.
 - `ctrl-v`: Paste.
+- `ctrl-x`: Cut.
 - `ctrl-s`: Save.
 - `ctrl-z`: Undo.
 - ...
