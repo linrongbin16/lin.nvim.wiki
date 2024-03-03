@@ -28,6 +28,10 @@ Try to support the most popular OS in the last 2 years (e.g. latest ubuntu-lts).
 
 ## Ctrl+? Keys
 
+> [!NOTE]
+>
+> For MacOS they're Cmd+? keys.
+
 - `ctrl-a`: Select all.
 - `ctrl-c`: Copy.
 - `ctrl-v`: Paste.
