@@ -11,11 +11,13 @@ There are several hooks provided for user customization, which allows you run so
 
 ## Plugins List
 
-- [plugins/users.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/users_sample.lua): You can add additional plugins here. It will be managed by [lazy.nvim](https://github.com/folke/lazy.nvim) along with builtin plugins [plugins/init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/init.lua).
+- [plugins/users.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/users_sample.lua): You can add additional plugins here.
+
+  > It will be managed by [lazy.nvim](https://github.com/folke/lazy.nvim) along with builtin plugins [plugins/init.lua](https://github.com/linrongbin16/lin.nvim/blob/f95777f26de2c27c6568862a14599bedc93a9cee/lua/plugins/init.lua).
 
 In case you want to disable some of the embed plugins, please use:
 
-- [user_plugins_blacklist.lua](https://github.com/linrongbin16/lin.nvim/blob/1471dd4882259bc3c59f11fc8aabd7d37df236a6/lua/user_plugins_blacklist_sample.lua#L1): The lazy plugin manager will disable items in this blacklist.
+- [plugins_blacklist.lua](https://github.com/linrongbin16/lin.nvim/blob/08b27d092a55b9a17436e09c6c55a5b9c93fa71c/lua/plugins_blacklist_sample.lua): The lazy plugin manager will disable items in this blacklist.
 
 ## Plugin Configuration
 
