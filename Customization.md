@@ -17,10 +17,6 @@ In case you want to disable some of the embed plugins, please use:
 
 - [user_plugins_blacklist.lua](https://github.com/linrongbin16/lin.nvim/blob/1471dd4882259bc3c59f11fc8aabd7d37df236a6/lua/user_plugins_blacklist_sample.lua#L1): The lazy plugin manager will disable items in this blacklist.
 
-Or even you want to entirely replace the embed plugins with your own plugin list, please use:
-
-- [user_plugins.lua](https://github.com/linrongbin16/lin.nvim/blob/4f387e8e1a3b12e395fd1bab2be2662afa46188f/lua/user_plugins_sample.lua): The lazy plugin manager will first detect this `user_plugins` lua module, if it's loaded successfully, it will skip the entire embed `plugins` lua module (include `plugins.color` and `plugins.users`).
-
 ## Plugin Configuration
 
 Once you add a new plugin, you may also need to configure it:
