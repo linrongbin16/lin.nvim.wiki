@@ -9,3 +9,5 @@
    - [Recommendations](https://github.com/linrongbin16/lin.nvim/wiki/Recommendations)
 - [Customization](https://github.com/linrongbin16/lin.nvim/wiki/Customization)
 - [Sponsor](https://github.com/linrongbin16/lin.nvim/wiki/Sponsor)
+   - [Wechat Pay](https://github.com/linrongbin16/lin.nvim/wiki/Wechat-Pay)
+   - [Alipay](https://github.com/linrongbin16/lin.nvim/wiki/Alipay)
